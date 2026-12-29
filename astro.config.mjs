@@ -5,8 +5,8 @@ import tailwindcss from '@tailwindcss/vite';
 import { loadEnv } from 'vite';
 
 // Production address of the website. Override with SITE_URL / SITE_BASE in .env if it ever changes.
-const PRODUCTION_URL = 'https://sina.sharif.edu';
-const PRODUCTION_BASE = '/~dolatshahi/';
+const GITHUB_URL = 'https://mahdirfi821.github.io';
+const GITHUB_BASE = '/DRG-Webpage/';
 
 const env = loadEnv(process.env.NODE_ENV ?? 'production', process.cwd(), '');
 const isDevServer = process.argv[2] === 'dev';
