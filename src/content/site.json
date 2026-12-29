@@ -1,0 +1,70 @@
+{
+  "title": "Kiarash M. Dolatshahi, Ph.D.",
+  "description": "Kiarash M. Dolatshahi is a Professor in the Department of Civil Engineering at Sharif University of Technology, Tehran. Research in earthquake engineering and computational mechanics.",
+  "language": "en",
+  "locale": "en_US",
+  "navigation": [
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Research",
+      "href": "/research/"
+    },
+    {
+      "label": "Publications",
+      "href": "/publications/"
+    },
+    {
+      "label": "Teaching",
+      "href": "/teaching/"
+    },
+    {
+      "label": "People",
+      "href": "/people/"
+    }
+  ],
+  "banner": {
+    "src": "banners/sharif-campus-banner",
+    "alt": "Panoramic view of the Sharif University of Technology campus",
+    "focal": "50% 50%"
+  },
+  "logo": {
+    "src": "university/sharif-logo",
+    "alt": "Sharif University of Technology",
+    "url": "https://www.sharif.ir/home"
+  },
+  "homepage": {
+    "newsLimit": 5,
+    "publicationsLimit": 5
+  },
+  "pages": {
+    "about": {
+      "title": "About",
+      "description": "Biography, education, academic appointments, administrative responsibilities and honors of Kiarash M. Dolatshahi, Professor of Civil Engineering at Sharif University of Technology.",
+      "lede": "Academic and professional background of Kiarash M. Dolatshahi."
+    },
+    "research": {
+      "title": "Research",
+      "description": "Research areas of Kiarash M. Dolatshahi at Sharif University of Technology: earthquake engineering and computational mechanics.",
+      "lede": "Research areas in earthquake engineering and computational mechanics."
+    },
+    "publications": {
+      "title": "Publications",
+      "description": "Publications by Kiarash M. Dolatshahi: journal articles, conference papers and reports. Search, sort and filter by year or type.",
+      "lede": "Journal articles, conference papers, reports and other scholarly output."
+    },
+    "teaching": {
+      "title": "Teaching",
+      "description": "Undergraduate and graduate courses taught by Kiarash M. Dolatshahi at Sharif University of Technology, with course resources and teaching assistants.",
+      "lede": "Courses taught at Sharif University of Technology, with course resources and teaching assistants."
+    },
+    "people": {
+      "title": "People",
+      "description": "Members of the research group of Kiarash M. Dolatshahi at Sharif University of Technology.",
+      "lede": "Members of the research group."
+    }
+  },
+  "copyrightHolder": "Kiarash M. Dolatshahi"
+}

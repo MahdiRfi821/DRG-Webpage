@@ -1,0 +1,100 @@
+---
+import { getImage } from 'astro:assets';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/source-serif-4';
+import '../styles/global.css';
+
+import { profile, site } from '../lib/content';
+import { findImage } from '../lib/images';
+import { personJsonLd } from '../lib/seo';
+import { withBase } from '../lib/url';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import BackToTop from '../components/BackToTop.astro';
+
+interface Props {
+  /** Page-specific title. The homepage omits it. */
+  title?: string;
+  description?: string;
+  /** Path of this page, e.g. "/" or "/research/". */
+  path?: string;
+  /** Emit Person/ProfilePage structured data (homepage). */
+  profileData?: boolean;
+}
+
+const { title, description = site.description, path = '/', profileData = false } = Astro.props;
+
+const pageTitle = title
+  ? `${title} | ${site.title}`
+  : `${profile.name.full} | ${profile.institution.name}`;
+
+// Canonical URLs exist only once SITE_URL is configured. We never invent a domain.
+const canonical = Astro.site ? new URL(withBase(path), Astro.site) : undefined;
+
+const shareSource = findImage(site.banner.src) ?? findImage(profile.portrait.src);
+let ogImage: string | undefined;
+if (shareSource && Astro.site) {
+  const generated = await getImage({ src: shareSource, width: 1200, height: 630, format: 'jpeg', quality: 80 });
+  ogImage = new URL(generated.src, Astro.site).href;
+}
+const portrait = findImage(profile.portrait.src);
+let portraitUrl: string | undefined;
+if (portrait && Astro.site) {
+  const generated = await getImage({ src: portrait, width: 800, format: 'jpeg', quality: 82 });
+  portraitUrl = new URL(generated.src, Astro.site).href;
+}
+const jsonLd = profileData ? personJsonLd(canonical, portraitUrl) : undefined;
+---
+
+<!doctype html>
+<html lang={site.language} class="no-js" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F7F7F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F161D" media="(prefers-color-scheme: dark)" />
+    {canonical && <link rel="canonical" href={canonical.href} />}
+    {canonical && <link rel="sitemap" href={new URL(withBase('/sitemap-index.xml'), Astro.site).href} />}
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content={site.title} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content={site.locale} />
+    {canonical && <meta property="og:url" content={canonical.href} />}
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    {ogImage && <meta property="og:image:width" content="1200" />}
+    {ogImage && <meta property="og:image:height" content="630" />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+
+    <!-- Apply the saved (or system) theme before first paint to avoid a flash. -->
+    <script is:inline>
+      (function () {
+        var root = document.documentElement;
+        var theme = 'light';
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+          else if (window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'dark';
+        } catch (e) {}
+        root.setAttribute('data-theme', theme);
+        root.classList.remove('no-js');
+      })();
+    </script>
+  </head>
+  <body id="top" tabindex="-1" style="outline:none">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <BackToTop />
+  </body>
+</html>

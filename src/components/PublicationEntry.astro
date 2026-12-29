@@ -1,0 +1,89 @@
+---
+import type { Publication } from '../types/content';
+import { doiUrl, profile, publicationLink } from '../lib/content';
+import { publicationTypeLabels } from '../lib/format';
+import { externalAttrs, resolveHref } from '../lib/url';
+
+interface Props {
+  publication: Publication;
+  /** Homepage style: no abstract or keywords, no data attributes. */
+  compact?: boolean;
+}
+const { publication: p, compact = false } = Astro.props;
+
+const href = publicationLink(p);
+const family = profile.name.family;
+
+const volumeIssue = p.volume ? `${p.volume}${p.issue ? `(${p.issue})` : ''}` : p.issue ? `(${p.issue})` : '';
+const venueParts = [volumeIssue && `Vol. ${volumeIssue}`.replace('Vol. (', 'No. ('), p.pages && `pp. ${p.pages}`, p.publisher].filter(Boolean);
+
+const searchText = [p.title, ...p.authors, p.venue, p.publisher, ...p.keywords, p.year, publicationTypeLabels[p.type]]
+  .filter(Boolean)
+  .join(' ')
+  .toLowerCase();
+const dataAttrs = compact
+  ? {}
+  : {
+      'data-title': p.title.toLowerCase(),
+      'data-year': p.year ?? '',
+      'data-type': p.type,
+      'data-search': searchText,
+    };
+const links = [
+  p.doi && { label: 'DOI', url: doiUrl(p.doi) },
+  p.url && { label: 'Publisher', url: p.url },
+  p.pdf && { label: 'PDF', url: resolveHref(p.pdf) },
+].filter((l): l is { label: string; url: string } => !!l);
+---
+
+<li class="row pub" id={`pub-${p.id}`} {...dataAttrs}>
+  <span class="row-when">{p.year ?? ''}</span>
+  <div>
+    <h3 class="pub-title">{href ? <a href={href} {...externalAttrs(href)}>{p.title}</a> : p.title}</h3>
+    {
+      p.authors.length > 0 && (
+        <p class="pub-authors">
+          {p.authors.map((a, i) => (
+            <>
+              {a.includes(family) ? <strong>{a}</strong> : a}
+              {i < p.authors.length - 1 && ', '}
+            </>
+          ))}
+        </p>
+      )
+    }
+    <p class="pub-venue">
+      {p.venue && <em>{p.venue}</em>}
+      {p.venue && venueParts.length > 0 && ', '}
+      {venueParts.join(', ')}
+      {(p.venue || venueParts.length > 0) && '.'}
+      {!compact && <span class="tag">{publicationTypeLabels[p.type]}</span>}
+      {p.note && <span class="pub-note"> {p.note}</span>}
+    </p>
+    {
+      !compact && p.keywords.length > 0 && (
+        <p class="pub-keywords">
+          <span class="sr-only">Keywords: </span>
+          {p.keywords.join(', ')}
+        </p>
+      )
+    }
+    {
+      !compact && p.abstract && (
+        <details class="pub-abstract">
+          <summary>Abstract</summary>
+          <p>{p.abstract}</p>
+        </details>
+      )
+    }
+    {
+      links.length > 0 && (
+        <ul class="pub-links">
+          {links.map((l) => (
+            <li><a href={l.url} {...externalAttrs(l.url)}>{l.label}</a></li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</li>

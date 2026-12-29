@@ -1,0 +1,8 @@
+---
+/** Inline text with ordinal superscripts (see rich() in lib/format.ts). */
+import { rich } from '../lib/format';
+interface Props {
+  text: string;
+}
+---
+<Fragment set:html={rich(Astro.props.text)} />

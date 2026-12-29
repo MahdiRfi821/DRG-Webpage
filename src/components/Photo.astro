@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import { findImage } from '../lib/images';
+import type { ImageRef } from '../types/content';
+
+interface Props {
+  /** Image reference from a content file. */
+  image?: ImageRef;
+  /** Used only for the placeholder when no file is present. */
+  expectedFile?: string;
+  monogram?: string;
+  widths: number[];
+  sizes: string;
+  /** Above-the-fold images load eagerly with high priority. */
+  priority?: boolean;
+  class?: string;
+}
+
+const { image, expectedFile, monogram, widths, sizes, priority = false, class: className } = Astro.props;
+const meta = findImage(image?.src);
+const isDev = import.meta.env.DEV;
+---
+
+<div class:list={['photo', className]}>
+  {
+    meta ? (
+      <Image
+        src={meta}
+        alt={image?.alt ?? ''}
+        widths={widths}
+        sizes={sizes}
+        format="webp"
+        quality={80}
+        loading={priority ? 'eager' : 'lazy'}
+        fetchpriority={priority ? 'high' : 'auto'}
+        decoding={priority ? 'sync' : 'async'}
+        style={image?.focal ? `object-position: ${image.focal}` : undefined}
+      />
+    ) : (
+      <div class="photo-placeholder" aria-hidden="true">
+        {monogram && <span class="photo-monogram">{monogram}</span>}
+        {isDev && expectedFile && <span class="photo-hint">Add {expectedFile}</span>}
+      </div>
+    )
+  }
+</div>

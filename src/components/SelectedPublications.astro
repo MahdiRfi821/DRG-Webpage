@@ -1,0 +1,21 @@
+---
+import { selectedPublications } from '../lib/content';
+import { withBase } from '../lib/url';
+import Section from './Section.astro';
+import PublicationEntry from './PublicationEntry.astro';
+
+const items = selectedPublications();
+---
+
+{
+  items.length > 0 && (
+    <Section id="publications" title="Selected publications">
+      <ul class="rows">
+        {items.map((p) => <PublicationEntry publication={p} compact />)}
+      </ul>
+      <p class="section-footnote">
+        <a href={withBase('/publications/')}>All publications</a>
+      </p>
+    </Section>
+  )
+}

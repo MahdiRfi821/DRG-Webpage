@@ -1,0 +1,273 @@
+{
+  "name": {
+    "full": "Kiarash M. Dolatshahi, Ph.D.",
+    "display": "Kiarash M. Dolatshahi",
+    "family": "Dolatshahi"
+  },
+  "title": "Professor",
+  "department": "Department of Civil Engineering",
+  "institution": {
+    "name": "Sharif University of Technology",
+    "url": "https://www.sharif.ir/home"
+  },
+  "location": "Tehran, Iran",
+  "intro": [
+    "Kiarash M. Dolatshahi is a Professor in the Department of Civil Engineering at Sharif University of Technology, where he has served on the faculty since 2012. His research interests are earthquake engineering and computational mechanics.",
+    "He received his Ph.D. and M.Eng. from the University at Buffalo, The State University of New York, and was a visiting professor at EPFL in 2016."
+  ],
+  "portrait": {
+    "src": "profile/kiarash-dolatshahi",
+    "alt": "Portrait of Kiarash M. Dolatshahi",
+    "focal": "50% 25%"
+  },
+  "contact": {
+    "email": "dolatshahi@sharif.edu",
+    "office": "Room 515",
+    "telephone": "+98 (21) 6616-4219",
+    "fax": "+98 (21) 6601-4828"
+  },
+  "positions": [
+    {
+      "title": "Professor",
+      "organization": {
+        "name": "Sharif University of Technology",
+        "url": "https://www.sharif.ir/home"
+      },
+      "start": "2023",
+      "end": "present",
+      "highlight": {
+        "order": 2
+      },
+      "category": "appointment"
+    },
+    {
+      "title": "Visiting Professor and Lecturer",
+      "organization": {
+        "name": "University of California, Los Angeles (UCLA)",
+        "url": "https://www.ucla.edu/"
+      },
+      "start": "2022",
+      "end": "2024",
+      "highlight": {
+        "order": 3
+      },
+      "category": "appointment"
+    },
+    {
+      "title": "Associate Professor",
+      "organization": {
+        "name": "Sharif University of Technology",
+        "url": "https://www.sharif.ir/home"
+      },
+      "start": "2018",
+      "end": "2023",
+      "category": "appointment"
+    },
+    {
+      "title": "Visiting Professor and Lecturer",
+      "organization": {
+        "name": "École polytechnique fédérale de Lausanne (EPFL)",
+        "url": "https://www.epfl.ch/"
+      },
+      "start": "2016",
+      "end": "2016",
+      "highlight": {
+        "order": 4
+      },
+      "category": "appointment"
+    },
+    {
+      "title": "Assistant Professor",
+      "organization": {
+        "name": "Sharif University of Technology",
+        "url": "https://www.sharif.ir/home"
+      },
+      "start": "2012",
+      "end": "2018",
+      "category": "appointment"
+    },
+    {
+      "title": "Research Assistant",
+      "organization": {
+        "name": "University at Buffalo, The State University of New York",
+        "url": "https://www.buffalo.edu/"
+      },
+      "start": "2009",
+      "end": "2012",
+      "category": "appointment"
+    },
+    {
+      "title": "Teaching Assistant",
+      "organization": {
+        "name": "University at Buffalo, The State University of New York",
+        "url": "https://www.buffalo.edu/"
+      },
+      "start": "2009",
+      "end": "2009",
+      "category": "appointment"
+    },
+    {
+      "title": "Chairman",
+      "organization": {
+        "name": "Department of Civil Engineering, Sharif University of Technology",
+        "url": "https://civil.sharif.ir/"
+      },
+      "start": "2025",
+      "end": "present",
+      "highlight": {
+        "order": 1
+      },
+      "category": "administrative"
+    },
+    {
+      "title": "Vice President in Research Affairs",
+      "organization": {
+        "name": "Department of Civil Engineering, Sharif University of Technology",
+        "url": "https://civil.sharif.ir/"
+      },
+      "start": "2023",
+      "end": "2025",
+      "highlight": {
+        "order": 5,
+        "note": "Previous position"
+      },
+      "category": "administrative"
+    },
+    {
+      "title": "Head of Concrete Technology Laboratory",
+      "organization": {
+        "name": "Department of Civil Engineering, Sharif University of Technology",
+        "url": "https://civil.sharif.ir/"
+      },
+      "start": "2021",
+      "end": "2022",
+      "category": "administrative"
+    },
+    {
+      "title": "Head of Earthquake Engineering Group",
+      "organization": {
+        "name": "Department of Civil Engineering, Sharif University of Technology",
+        "url": "https://civil.sharif.ir/"
+      },
+      "start": "2017",
+      "end": "2021",
+      "category": "administrative"
+    },
+    {
+      "title": "Scientific Secretary of the 10th National Conference of Civil Engineering",
+      "organization": {
+        "name": "Department of Civil Engineering, Sharif University of Technology",
+        "url": "https://civil.sharif.ir/"
+      },
+      "start": "2017",
+      "end": "2017",
+      "category": "administrative"
+    },
+    {
+      "title": "Vice President in Student Affairs",
+      "organization": {
+        "name": "Department of Civil Engineering, Sharif University of Technology",
+        "url": "https://civil.sharif.ir/"
+      },
+      "start": "2013",
+      "end": "2016",
+      "category": "administrative"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ph.D.",
+      "organization": {
+        "name": "University at Buffalo, The State University of New York",
+        "url": "http://www.csee.buffalo.edu/"
+      },
+      "start": "2008",
+      "end": "2012",
+      "highlight": {
+        "order": 6,
+        "label": "Ph.D. and M.Eng."
+      },
+      "thesisTitle": "Computational, analytical, and experimental modeling of masonry structures",
+      "advisor": "Professor Amjad J. Aref"
+    },
+    {
+      "degree": "M.Eng.",
+      "organization": {
+        "name": "University at Buffalo, The State University of New York",
+        "url": "http://www.csee.buffalo.edu/"
+      },
+      "start": "2008",
+      "end": "2010"
+    },
+    {
+      "degree": "M.S.",
+      "organization": {
+        "name": "Sharif University of Technology",
+        "url": "https://www.sharif.ir/home"
+      },
+      "start": "2006",
+      "end": "2008",
+      "thesisTitle": "The Application of Inverse Vibration in Modifying the Dynamic Properties of Damped MDOF Structural Models",
+      "advisor": "Professor F. Rahimzadeh"
+    },
+    {
+      "degree": "B.S.",
+      "organization": {
+        "name": "Sharif University of Technology",
+        "url": "https://www.sharif.ir/home"
+      },
+      "start": "2002",
+      "end": "2006"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Teaching Excellence Award, Sharif University of Technology",
+      "year": "2022"
+    },
+    {
+      "title": "Distinguished researcher of the Civil Engineering Department, Sharif University of Technology",
+      "year": "2018"
+    },
+    {
+      "title": "Ranked 8th among 16,010 participants in the Iranian nationwide graduate entrance examination",
+      "year": "2006"
+    },
+    {
+      "title": "Silver Medal, National Civil Engineering Olympiad",
+      "year": "2006"
+    },
+    {
+      "title": "Third-place winner in the poster competition, MCEER",
+      "year": "2011"
+    }
+  ],
+  "biography": [
+    "Kiarash M. Dolatshahi, Ph.D., is a Professor in the Department of Civil Engineering at Sharif University of Technology in Tehran, Iran, where he has been a member of the faculty since 2012. His research interests are earthquake engineering and computational mechanics.",
+    "He completed his B.S. (2002–2006) and M.S. (2006–2008) at Sharif University of Technology, and then pursued graduate study at the University at Buffalo, The State University of New York, where he received his M.Eng. (2008–2010) and Ph.D. (2008–2012).",
+    "In 2016 he was a Visiting Professor at the École polytechnique fédérale de Lausanne (EPFL). From 2013 to 2016 he served as Vice President in Student Affairs at Sharif University of Technology."
+  ],
+  "profiles": [
+    { "platform": "linkedin", "url": "https://www.linkedin.com/in/kiarash-dolatshahi-0a20aba0" },
+    { "platform": "researchgate", "url": "https://www.researchgate.net/profile/Kiarash-Dolatshahi" },
+    { "platform": "google-scholar", "url": "https://scholar.google.com/citations?user=5YyeCsQAAAAJ" },
+    { "platform": "orcid", "url": "https://orcid.org/0000-0001-5665-7173" }
+  ],
+  "technicalReviewer": [
+    "ASCE Journal of Structural Engineering",
+    "ASCE Journal of Bridge Engineering",
+    "ASCE Journal of Computing in Civil Engineering",
+    "Engineering Structures",
+    "Journal of Earthquake Engineering",
+    "Construction and Building Materials",
+    "Thin-Walled Structures",
+    "Bulletin of Earthquake Engineering",
+    "Structural Control and Health Monitoring",
+    "Journal of Building Engineering",
+    "Earthquake Engineering and Structural Dynamics",
+    "Structural Health Monitoring",
+    "Measurement",
+    "Advances in Engineering Software",
+    "Automation in Construction"
+  ]
+}

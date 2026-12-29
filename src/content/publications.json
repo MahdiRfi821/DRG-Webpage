@@ -1,0 +1,1479 @@
+{
+  "items": [
+    {
+      "id": "hazard-level-consistent-deterioration-model-for-steel-w",
+      "title": "Hazard level consistent deterioration model for steel W-shape connections",
+      "authors": [
+        "Amirhossein Ganjizadeh",
+        "Mahshad Jamdar",
+        "Amirhossein Orumiyehei",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2027,
+      "type": "journal",
+      "venue": "Soil Dynamics and Earthquake Engineering",
+      "volume": "212",
+      "pages": "110714",
+      "doi": "10.1016/j.soildyn.2026.110714"
+    },
+    {
+      "id": "cyclic-performance-of-composite-steel-masonry-shear-walls",
+      "title": "Cyclic performance of composite steel-masonry shear walls: DIC-based characterization of damage progression",
+      "authors": [
+        "Amirhossain Mohammadi",
+        "Kiarash M. Dolatshahi",
+        "Siamak Epackachi",
+        "Farhad Jedari Zarezadeh",
+        "Mohammadhossein Dinizarnagh"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Construction and Building Materials",
+      "volume": "552",
+      "pages": "149000",
+      "doi": "10.1016/j.conbuildmat.2026.149000"
+    },
+    {
+      "id": "multi-stage-seismic-retrofit-of-buildings-a-risk",
+      "title": "Multi-stage seismic retrofit of buildings: a risk-based multi criteria decision-making procedure",
+      "authors": [
+        "Amirhossein Orumiyehei",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Bulletin of Earthquake Engineering",
+      "volume": "24",
+      "issue": "12",
+      "pages": "11561-11591",
+      "doi": "10.1007/s10518-026-02673-9"
+    },
+    {
+      "id": "failure-mode-dependent-fragility-curves-of-reinforced-concrete",
+      "title": "Failure mode dependent fragility curves of reinforced concrete columns under protocol-induced loading",
+      "authors": [
+        "Ramina Mehdipour",
+        "Amirhossein Ganjizadeh",
+        "Hossein Ghorbani",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "volume": "172",
+      "pages": "114310",
+      "doi": "10.1016/j.engappai.2026.114310"
+    },
+    {
+      "id": "quantifying-loading-protocol-induced-uncertainty-in-the-seismic",
+      "title": "Quantifying loading protocol-induced uncertainty in the seismic fragility of steel beam-to-column connections",
+      "authors": [
+        "Amirhossein Ganjizadeh",
+        "Ramina Mehdipour",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Bulletin of Earthquake Engineering",
+      "volume": "24",
+      "issue": "7",
+      "pages": "5293-5328",
+      "doi": "10.1007/s10518-026-02426-8"
+    },
+    {
+      "id": "data-driven-clustering-of-quasi-static-cyclic-loading",
+      "title": "Data-Driven Clustering of Quasi-Static Cyclic Loading Protocols: Application to Steel Beam-to-Column Connections",
+      "authors": [
+        "Amirhossein Ganjizadeh",
+        "Kiarash M. Dolatshahi",
+        "Mohammadjavad Hamidia"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "350",
+      "pages": "121914",
+      "doi": "10.1016/j.engstruct.2025.121914"
+    },
+    {
+      "id": "hybrid-data-driven-mechanics-based-method-for-seismic",
+      "title": "Hybrid Data-Driven Mechanics-Based Method for Seismic Demand Estimation of Steel Moment-Resisting Frame Buildings",
+      "authors": [
+        "Reza Karami",
+        "Omid Yazdanpanah",
+        "Mahshad Jamdar",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Journal of Computing in Civil Engineering",
+      "volume": "40",
+      "issue": "2",
+      "pages": "04025152",
+      "doi": "10.1061/jccee5.cpeng-6926"
+    },
+    {
+      "id": "physics-guided-nonlinear-response-prediction-of-rc-columns",
+      "title": "Physics-guided nonlinear response prediction of RC Columns using partial simulation data and machine learning",
+      "authors": [
+        "Majid Sheikhi",
+        "Kiarash M. Dolatshahi",
+        "Amir Hossein Asjodi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Results in Engineering",
+      "volume": "29",
+      "pages": "109208",
+      "doi": "10.1016/j.rineng.2026.109208"
+    },
+    {
+      "id": "pixel-level-multicategory-semantic-segmentation-of-visible-seismic",
+      "title": "Pixel-level multicategory semantic segmentation of visible seismic damage in bridge piers using an Attention-Mamba Transformer-based U-Net model",
+      "authors": [
+        "Ensieh Ali Bakhshi",
+        "Omid Yazdanpanah",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Automation in Construction",
+      "volume": "181",
+      "pages": "106587",
+      "doi": "10.1016/j.autcon.2025.106587"
+    },
+    {
+      "id": "probabilistic-failure-mode-dependent-reconstruction-of-the-force",
+      "title": "Probabilistic failure mode-dependent reconstruction of the force-deformation response in reinforced concrete shear walls",
+      "authors": [
+        "Pouya Ebrahimi",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi",
+        "Henry V. Burton"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Structural Safety",
+      "volume": "119",
+      "pages": "102669",
+      "doi": "10.1016/j.strusafe.2025.102669"
+    },
+    {
+      "id": "seismic-safety-assessment-of-reinforced-concrete-columns",
+      "title": "Seismic safety assessment of reinforced concrete columns through multi-variate fragility analysis",
+      "authors": [
+        "Ramina Mehdipour",
+        "Mohammadjavad Hamidia",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2026,
+      "type": "journal",
+      "venue": "Reliability Engineering &amp; System Safety",
+      "volume": "267",
+      "pages": "111809",
+      "doi": "10.1016/j.ress.2025.111809"
+    },
+    {
+      "id": "quantifying-hybrid-failure-mode-in-cyclic-loaded-reinforced",
+      "title": "Quantifying hybrid failure mode in cyclic-loaded reinforced concrete shear walls: Integrating unsupervised and supervised learning techniques",
+      "authors": [
+        "Pouya Ebrahimi",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2025,
+      "type": "journal",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "volume": "162",
+      "pages": "112346",
+      "doi": "10.1016/j.engappai.2025.112346"
+    },
+    {
+      "id": "probabilistic-fragility-assessment-of-multi-span-bridges-anti",
+      "title": "Probabilistic Fragility Assessment of Multi-Span Bridges: Anti-Symmetric Modes and Spatial Variability Using the Bouc-Wen Model",
+      "authors": [
+        "Arman Aghaei Meibodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2025,
+      "type": "journal",
+      "venue": "Results in Engineering",
+      "pages": "107357",
+      "doi": "10.1016/j.rineng.2025.107357"
+    },
+    {
+      "id": "reconstructing-the-complete-force-deformation-response-envelope",
+      "title": "Reconstructing the complete force‐deformation response envelope for unreinforced masonry walls using self‐supervised learning",
+      "authors": [
+        "Sepehr Saeidi",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi",
+        "Henry V Burton"
+      ],
+      "year": 2025,
+      "type": "journal",
+      "venue": "Earthquake Spectra",
+      "volume": "41",
+      "issue": "3",
+      "pages": "2150-2176",
+      "doi": "10.1177/87552930251327226"
+    },
+    {
+      "id": "data-driven-nonmodel-seismic-assessment-of-eccentrically-braced",
+      "title": "Data-driven nonmodel seismic assessment of eccentrically braced frames with soil-structure interaction",
+      "authors": [
+        "Mahshad Jamdar",
+        "Kiarash M. Dolatshahi",
+        "Omid Yazdanpanah"
+      ],
+      "year": 2025,
+      "type": "journal",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "volume": "139",
+      "pages": "109549",
+      "doi": "10.1016/j.engappai.2024.109549"
+    },
+    {
+      "id": "geometrical-effects-on-the-seismic-fragility-of-multi",
+      "title": "Geometrical Effects on the Seismic Fragility of Multi-Span Bridges Under Asynchronous Excitation",
+      "authors": [
+        "Arman Aghaei Meibodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2025,
+      "type": "preprint",
+      "venue": "SSRN",
+      "doi": "10.2139/ssrn.5384371"
+    },
+    {
+      "id": "probabilistic-fragility-assessment-of-multi-span-bridges-anti-preprint",
+      "title": "Probabilistic Fragility Assessment of Multi-Span Bridges: Anti-Symmetric Modes and Spatial Variability Using the Bouc-Wen Model",
+      "authors": [
+        "Arman Aghaei Meibodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2025,
+      "type": "preprint",
+      "venue": "SSRN",
+      "doi": "10.2139/ssrn.5168506"
+    },
+    {
+      "id": "quantifying-hybrid-failure-modes-of-unreinforced-masonry-walls",
+      "title": "Quantifying Hybrid Failure Modes of Unreinforced Masonry Walls through Experimental Data Analysis",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Sepehr Saeidi",
+        "Kiarash M. Dolatshahi",
+        "Henry V. Burton"
+      ],
+      "year": 2024,
+      "type": "journal",
+      "venue": "Journal of Structural Engineering",
+      "volume": "150",
+      "issue": "11",
+      "pages": "04024155",
+      "doi": "10.1061/jsendh.steng-13028"
+    },
+    {
+      "id": "multivariable-fragility-surfaces-for-earthquake-induced-damage-assessment",
+      "title": "Multivariable fragility surfaces for earthquake-induced damage assessment of buildings integrating structural features",
+      "authors": [
+        "Mahshad Jamdar",
+        "Kiarash M. Dolatshahi",
+        "Omid Yazdanpanah"
+      ],
+      "year": 2024,
+      "type": "journal",
+      "venue": "Bulletin of Earthquake Engineering",
+      "volume": "22",
+      "issue": "13",
+      "pages": "6675-6705",
+      "doi": "10.1007/s10518-024-02013-9"
+    },
+    {
+      "id": "hybrid-stacked-neural-network-empowered-by-novel-loss",
+      "title": "Hybrid stacked neural network empowered by novel loss function for structural response history prediction using input excitation and roof acceleration",
+      "authors": [
+        "Reza Karami",
+        "Omid Yazdanpanah",
+        "Kiarash M. Dolatshahi",
+        "Minwoo Chang"
+      ],
+      "year": 2024,
+      "type": "journal",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "volume": "136",
+      "pages": "108984",
+      "doi": "10.1016/j.engappai.2024.108984"
+    },
+    {
+      "id": "seismic-performance-of-buildings-during-the-magnitude-7",
+      "title": "Seismic performance of buildings during the magnitude 7.3 Kermanshah, Iran earthquake",
+      "authors": [
+        "S. Saied Hosseini Varzandeh",
+        "Mojtaba Mahsuli",
+        "Hamed Kashani",
+        "Kiarash M. Dolatshahi",
+        "Mohammadjavad Hamidia"
+      ],
+      "year": 2024,
+      "type": "journal",
+      "venue": "Journal of Building Engineering",
+      "volume": "91",
+      "pages": "109522",
+      "doi": "10.1016/j.jobe.2024.109522"
+    },
+    {
+      "id": "computer-vision-based-quantification-of-updated-stiffness",
+      "title": "Computer vision-based quantification of updated stiffness for damaged RC columns after earthquake",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Majid Sheikhi",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2024,
+      "type": "journal",
+      "venue": "Advances in Engineering Software",
+      "volume": "190",
+      "pages": "103597",
+      "doi": "10.1016/j.advengsoft.2024.103597"
+    },
+    {
+      "id": "seismic-in-plane-behavior-of-composite-masonry-walls",
+      "title": "Seismic in-plane behavior of composite masonry walls strengthened with cold rolled steel sheets",
+      "authors": [
+        "Mohammad Amin Haghighi",
+        "Siamak Epackachi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2024,
+      "type": "journal",
+      "venue": "Structures",
+      "volume": "69",
+      "pages": "107418",
+      "doi": "10.1016/j.istruc.2024.107418"
+    },
+    {
+      "id": "fragility-scheme-of-multi-span-bridge-under-asynchronous",
+      "title": "Fragility Scheme of Multi-Span Bridge Under Asynchronous Excitation and Anti-Symmetric Modes",
+      "authors": [
+        "Arman Aghaei Meibodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2024,
+      "type": "preprint",
+      "venue": "SSRN",
+      "doi": "10.2139/ssrn.4984751"
+    },
+    {
+      "id": "nonmodel-rapid-seismic-assessment-of-eccentrically-braced-frames",
+      "title": "Nonmodel rapid seismic assessment of eccentrically braced frames incorporating masonry infills using machine learning techniques",
+      "authors": [
+        "Romina Chalabi",
+        "Omid Yazdanpanah",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Journal of Building Engineering",
+      "volume": "79",
+      "pages": "107784",
+      "doi": "10.1016/j.jobe.2023.107784"
+    },
+    {
+      "id": "experimental-investigation-of-hydrodynamic-interaction-between-a-squat",
+      "title": "Experimental investigation of hydrodynamic interaction between a squat submarine operating behind a ship",
+      "authors": [
+        "Samyar Sarraf",
+        "Madjid Abbaspour",
+        "Kiarash M. Dolatshahi",
+        "Sadyar Sarraf",
+        "Mahdi Sani"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Ocean Engineering",
+      "volume": "279",
+      "pages": "114559",
+      "doi": "10.1016/j.oceaneng.2023.114559"
+    },
+    {
+      "id": "three-dimensional-fragility-surface-for-reinforced-concrete-shear",
+      "title": "Three‐dimensional fragility surface for reinforced concrete shear walls using image‐based damage features",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi",
+        "Henry V. Burton"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Earthquake Engineering &amp; Structural Dynamics",
+      "volume": "52",
+      "issue": "8",
+      "pages": "2533-2553",
+      "doi": "10.1002/eqe.3832"
+    },
+    {
+      "id": "multivariable-fragility-curves-for-unreinforced-masonry-walls",
+      "title": "Multivariable fragility curves for unreinforced masonry walls",
+      "authors": [
+        "Samane Rezaei",
+        "Kiarash M. Dolatshahi",
+        "Amir Hossein Asjodi"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Bulletin of Earthquake Engineering",
+      "volume": "21",
+      "issue": "7",
+      "pages": "3357-3398",
+      "doi": "10.1007/s10518-023-01649-3"
+    },
+    {
+      "id": "rapid-seismic-fragility-curves-assessment-of-eccentrically-braced",
+      "title": "Rapid seismic fragility curves assessment of eccentrically braced frames through an output-only nonmodel-based procedure and machine learning techniques",
+      "authors": [
+        "Omid Yazdanpanah",
+        "Kiarash M. Dolatshahi",
+        "Omid Moammer"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "278",
+      "pages": "115290",
+      "doi": "10.1016/j.engstruct.2022.115290"
+    },
+    {
+      "id": "hydrodynamic-interaction-of-a-squat-submarine-towed",
+      "title": "Hydrodynamic interaction of a squat submarine towed by a marine vessel: Experimental investigation",
+      "authors": [
+        "Samyar Sarraf",
+        "Madjid Abbaspour",
+        "Kiarash M. Dolatshahi",
+        "Sadyar Sarraf",
+        "Mahdi Sani"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Ocean Engineering",
+      "volume": "271",
+      "pages": "113736",
+      "doi": "10.1016/j.oceaneng.2023.113736"
+    },
+    {
+      "id": "extended-fragility-surfaces-for-unreinforced-masonry-walls",
+      "title": "Extended fragility surfaces for unreinforced masonry walls using vision-derived damage parameters",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2023,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "278",
+      "pages": "115467",
+      "doi": "10.1016/j.engstruct.2022.115467"
+    },
+    {
+      "id": "experimental-and-numerical-investigation-of-squat-submarines-hydrodynamic",
+      "title": "Experimental and numerical investigation of squat submarines hydrodynamic performances",
+      "authors": [
+        "Sadyar Sarraf",
+        "Madjid Abbaspour",
+        "Kiarash M. Dolatshahi",
+        "Samyar Sarraf",
+        "Mahdi Sani"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Ocean Engineering",
+      "volume": "266",
+      "pages": "112849",
+      "doi": "10.1016/j.oceaneng.2022.112849"
+    },
+    {
+      "id": "machine-learning-aided-scenario-based-seismic-drift-measurement",
+      "title": "Machine learning-aided scenario-based seismic drift measurement for RC moment frames using visual features of surface damage",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Sina Mansourdehghan",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Measurement",
+      "volume": "205",
+      "pages": "112195",
+      "doi": "10.1016/j.measurement.2022.112195"
+    },
+    {
+      "id": "peak-drift-ratio-estimation-for-unreinforced-masonry-walls",
+      "title": "Peak drift ratio estimation for unreinforced masonry walls using visual features of damage",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Bulletin of Earthquake Engineering",
+      "volume": "20",
+      "issue": "15",
+      "pages": "8357-8379",
+      "doi": "10.1007/s10518-022-01523-8"
+    },
+    {
+      "id": "machine-learning-based-seismic-damage-assessment-of-non",
+      "title": "Machine learning-based seismic damage assessment of non-ductile RC beam-column joints using visual damage indices of surface crack patterns",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Sina Mansourdehghan",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Structures",
+      "volume": "45",
+      "pages": "2038-2050",
+      "doi": "10.1016/j.istruc.2022.09.010"
+    },
+    {
+      "id": "damage-assessments-of-reinforced-concrete-shear-walls",
+      "title": "Damage assessments of reinforced concrete shear walls using visual features of surface crack patterns",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Sana Shahoveisi",
+        "Hamed Momeni",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Structural and Construction Engineering",
+      "volume": "9",
+      "issue": "8",
+      "pages": "20-39"
+    },
+    {
+      "id": "evaluation-of-capacity-and-performance-of-composite-shear",
+      "title": "Evaluation of capacity and performance of composite shear walls with T-shaped stiffeners",
+      "authors": [
+        "Hadi Zarrin-Tala",
+        "Ahmad Maleki",
+        "Mohammad Ali Lotfollahi-Yaghin"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Structural and Construction Engineering",
+      "volume": "9",
+      "issue": "8",
+      "pages": "159-179"
+    },
+    {
+      "id": "progressive-collapse-resistance-of-cable-net-structures",
+      "title": "Progressive collapse resistance of cable net structures",
+      "authors": [
+        "Amin Vaezzadeh",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "195",
+      "pages": "107347",
+      "doi": "10.1016/j.jcsr.2022.107347"
+    },
+    {
+      "id": "data-driven-damage-assessment-of-reinforced-concrete-shear",
+      "title": "Data-driven damage assessment of reinforced concrete shear walls using visual features of damage",
+      "authors": [
+        "Sina Mansourdehghan",
+        "Kiarash M. Dolatshahi",
+        "Amir Hossein Asjodi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Building Engineering",
+      "volume": "53",
+      "pages": "104509",
+      "doi": "10.1016/j.jobe.2022.104509"
+    },
+    {
+      "id": "empirical-equations-for-estimation-of-seismic-forces",
+      "title": "Empirical equations for estimation of seismic forces on nonstructural components in RC buildings",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Fazel Nejabati",
+        "Amirali Sourani",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Structural and Construction Engineering"
+    },
+    {
+      "id": "spatial-analysis-of-damage-evolution-in-cyclic-loaded",
+      "title": "Spatial analysis of damage evolution in cyclic-loaded reinforced concrete shear walls",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi",
+        "Arvin Ebrahimkhanlou"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Building Engineering",
+      "volume": "49",
+      "pages": "104032",
+      "doi": "10.1016/j.jobe.2022.104032"
+    },
+    {
+      "id": "performance-level-assessment-of-reinforced-concrete-shear-walls",
+      "title": "Performance level assessment of reinforced concrete shear walls using machine learning methods",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Sina Mansourdehghan",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "conference",
+      "venue": "13th National congress on civil engineering, Isfahan, Iran"
+    },
+    {
+      "id": "hybrid-approach-for-full-nonlinear-response-of-reinforced-concrete-columns",
+      "title": "Data-Driven Hybrid Approach for Full Nonlinear Response Estimation of Reinforced Concrete Columns",
+      "authors": [
+        "Majid Sheikhi",
+        "Kiarash M. Dolatshahi",
+        "Amir Hossein Asjodi"
+      ],
+      "year": 2025,
+      "type": "conference",
+      "venue": "14th National congress on civil engineering, Tehran, Iran"
+    },
+    {
+      "id": "seismic-displacement-ratios-for-soil-pile-structure-systems",
+      "title": "Seismic displacement ratios for soil-pile-structure systems allowed to uplift",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Amir Vafaei",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Soil Dynamics and Earthquake Engineering",
+      "volume": "155",
+      "pages": "107171",
+      "doi": "10.1016/j.soildyn.2022.107171"
+    },
+    {
+      "id": "peak-drift-ratio-estimation-for-rc-moment-frames",
+      "title": "Peak drift ratio estimation for RC moment frames using multifractal dimensions of surface crack patterns",
+      "authors": [
+        "Mohammadjavad Hamidia",
+        "Amirhossein Ganjizadeh",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "255",
+      "pages": "113893",
+      "doi": "10.1016/j.engstruct.2022.113893"
+    },
+    {
+      "id": "stiffness-and-strength-estimation-of-damaged-unreinforced-masonry",
+      "title": "Stiffness and Strength Estimation of Damaged Unreinforced Masonry Walls Using Crack Pattern",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Katrin Beyer"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Journal of Earthquake Engineering",
+      "volume": "26",
+      "issue": "2",
+      "pages": "837-856",
+      "doi": "10.1080/13632469.2019.1693446"
+    },
+    {
+      "id": "inelastic-displacement-ratios-for-structures-considering-nonlinear-soil",
+      "title": "Inelastic Displacement Ratios for Structures Considering Nonlinear Soil-Pile-Structure Interactions",
+      "authors": [
+        "Ashkan B. Jeddi",
+        "Nariman L. Dehghani",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "conference",
+      "venue": "Geo-Congress 2022",
+      "pages": "257-267",
+      "doi": "10.1061/9780784484043.025"
+    },
+    {
+      "id": "design-validation-and-application-of-a-hybrid-shape",
+      "title": "Design, validation, and application of a hybrid shape memory alloy-magnetorheological fluid-based core bracing system under tension and compression",
+      "authors": [
+        "Shahin Zareie",
+        "Mohammadjavad Hamidia",
+        "Abolghassem Zabihollah",
+        "Rafiq Ahmad",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2022,
+      "type": "journal",
+      "venue": "Structures",
+      "volume": "35",
+      "pages": "1151-1161",
+      "doi": "10.1016/j.istruc.2021.08.094"
+    },
+    {
+      "id": "prediction-of-drift-ratio-and-residual-stiffness",
+      "title": "Prediction of drift ratio and residual stiffness of reinforced concrete shear walls using crack pattern analysis",
+      "authors": [
+        "Amir Hossein Asjodi Sina Mansourdehghan",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2021,
+      "type": "conference",
+      "venue": "24th annual concrete and earthquake conventions, Tehran, Iran"
+    },
+    {
+      "id": "earthquake-induced-economic-loss-estimation-of-eccentrically-braced",
+      "title": "Earthquake-induced economic loss estimation of eccentrically braced frames through roof acceleration-based nonmodel approach",
+      "authors": [
+        "Omid Yazdanpanah",
+        "Kiarash M. Dolatshahi",
+        "Omid Moammer"
+      ],
+      "year": 2021,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "187",
+      "pages": "106888",
+      "doi": "10.1016/j.jcsr.2021.106888"
+    },
+    {
+      "id": "experimental-investigation-of-moment-resisting-frames-with-perforated",
+      "title": "Experimental investigation of moment resisting frames with perforated shear link",
+      "authors": [
+        "Seyed Rasoul Mirghaderi",
+        "Behrouz Mahmoudi",
+        "Ali Gharavi",
+        "Kiarash M. Dolatshahi",
+        "Siamak Epackachi"
+      ],
+      "year": 2021,
+      "type": "journal",
+      "venue": "Structures",
+      "volume": "32",
+      "pages": "516-531",
+      "doi": "10.1016/j.istruc.2021.03.060"
+    },
+    {
+      "id": "three-dimensional-nonlinear-dynamic-analysis-of-slack-cable",
+      "title": "Three-dimensional nonlinear dynamic analysis of slack cable structures using node Relaxation method",
+      "authors": [
+        "Amin Vaezzadeh",
+        "Mehdi Ahmadizadeh",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2021,
+      "type": "journal",
+      "venue": "Structures",
+      "volume": "29",
+      "pages": "586-599",
+      "doi": "10.1016/j.istruc.2020.11.026"
+    },
+    {
+      "id": "shake-table-test-of-a-masonry-building-retrofitted",
+      "title": "Shake table test of a masonry building retrofitted with shotcrete",
+      "authors": [
+        "Amirhossein Ghezelbash",
+        "Katrin Beyer",
+        "Kiarash M. Dolatshahi",
+        "Mohammad Yekrangnia"
+      ],
+      "year": 2020,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "219",
+      "pages": "110912",
+      "doi": "10.1016/j.engstruct.2020.110912"
+    },
+    {
+      "id": "arc-length-method-an-application-of-artificial-intelligence",
+      "title": "Arc Length method, an application of artificial intelligence in infrastructure crack monitoring",
+      "authors": [
+        "Mohammad Javad Daeizadeh",
+        "Amir Hossein Asjodi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2020,
+      "type": "conference",
+      "venue": "1st International Conference on Civil Engineering, Architecture, Development and Reconstruction of Urban Infrastructures, Tehran, Iran"
+    },
+    {
+      "id": "collapse-risk-and-earthquake-induced-loss-assessment",
+      "title": "Collapse risk and earthquake-induced loss assessment of buildings with eccentrically braced frames",
+      "authors": [
+        "Omid Moammer",
+        "Hamid M. Madani",
+        "Kiarash M. Dolatshahi",
+        "Mehrdad Ghyabi"
+      ],
+      "year": 2020,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "168",
+      "pages": "105998",
+      "doi": "10.1016/j.jcsr.2020.105998"
+    },
+    {
+      "id": "strength-and-stiffness-estimation-of-damaged-reinforced-concrete",
+      "title": "Strength and stiffness estimation of damaged reinforced concrete shear walls using crack patterns",
+      "authors": [
+        "Hamid M. Madani",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2020,
+      "type": "journal",
+      "venue": "Structural Control and Health Monitoring",
+      "volume": "27",
+      "issue": "4",
+      "pages": "e2494",
+      "doi": "10.1002/stc.2494"
+    },
+    {
+      "id": "topology-optimization-of-wave-barriers-for-mitigation",
+      "title": "Topology Optimization of Wave Barriers for Mitigation of Vertical Component of Seismic Ground Motions",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amir Rezaie",
+        "Reza Rafiee-Dehkharghani"
+      ],
+      "year": 2020,
+      "type": "journal",
+      "venue": "Journal of Earthquake Engineering",
+      "volume": "24",
+      "issue": "1",
+      "pages": "84-108",
+      "doi": "10.1080/13632469.2017.1398694"
+    },
+    {
+      "id": "arc-length-method-for-extracting-crack-pattern-characteristics",
+      "title": "Arc Length method for extracting crack pattern characteristics",
+      "authors": [
+        "Amir Hossein Asjodi",
+        "Mohammad Javad Daeizadeh",
+        "Mohammadjavad Hamidia",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2020,
+      "type": "journal",
+      "venue": "Structural Control and Health Monitoring",
+      "volume": "28",
+      "issue": "1",
+      "doi": "10.1002/stc.2653"
+    },
+    {
+      "id": "experimental-study-on-seismic-behavior-of-masonry-buildings",
+      "title": "Experimental study on seismic behavior of masonry buildings retrofitted with shotcrete",
+      "authors": [
+        "Amirhossein Ghezelbash",
+        "Katrin Beyer",
+        "Kiarash M. Dolatshahi",
+        "Mohammad Yekrangnia"
+      ],
+      "year": 2019,
+      "type": "conference",
+      "venue": "8th international conference on seismology and earthquake engineering. SEE8"
+    },
+    {
+      "id": "displacement-ratios-for-structures-with-material-degradation",
+      "title": "Displacement ratios for structures with material degradation and foundation uplift",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amir Vafaei",
+        "Kamyar Kildashti",
+        "Mohammadjavad Hamidia"
+      ],
+      "year": 2019,
+      "type": "journal",
+      "venue": "Bulletin of Earthquake Engineering",
+      "volume": "17",
+      "issue": "9",
+      "pages": "5133-5157",
+      "doi": "10.1007/s10518-019-00653-w"
+    },
+    {
+      "id": "predictive-equations-for-drift-ratio-and-damage-assessment",
+      "title": "Predictive equations for drift ratio and damage assessment of RC shear walls using surface crack patterns",
+      "authors": [
+        "Hamed Momeni",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2019,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "190",
+      "pages": "410-421",
+      "doi": "10.1016/j.engstruct.2019.04.018"
+    },
+    {
+      "id": "experimental-study-of-steel-moment-resisting-frames",
+      "title": "Experimental study of steel moment resisting frames with shear link",
+      "authors": [
+        "Farid Mahmoudi",
+        "Kiarash M. Dolatshahi",
+        "Mojtaba Mahsuli",
+        "Mohammad T. Nikoukalam",
+        "Amir Shahmohammadi"
+      ],
+      "year": 2019,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "154",
+      "pages": "197-208",
+      "doi": "10.1016/j.jcsr.2018.11.027"
+    },
+    {
+      "id": "abaqus-models-and-input-files-for-simplified-micro",
+      "title": "Abaqus models and input files for simplified micro models of in-plane loaded masonry walls",
+      "authors": [
+        "Bastian Valentin Wilding",
+        "Kiarash M. Dolatshahi",
+        "Katrin Beyer"
+      ],
+      "year": 2019,
+      "type": "other",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.2602584"
+    },
+    {
+      "id": "soil-buried-wave-barriers-for-vibration-control",
+      "title": "Soil-buried wave barriers for vibration control of structures subjected to vertically incident shear waves",
+      "authors": [
+        "Amir Rezaie",
+        "Reza Rafiee-Dehkharghani",
+        "Kiarash M. Dolatshahi",
+        "Seyed Rasoul Mirghaderi"
+      ],
+      "year": 2018,
+      "type": "journal",
+      "venue": "Soil Dynamics and Earthquake Engineering",
+      "volume": "109",
+      "pages": "312-323",
+      "doi": "10.1016/j.soildyn.2018.03.020"
+    },
+    {
+      "id": "experimental-investigation-of-slitted-web-steel-moment-resisting",
+      "title": "Experimental investigation of slitted web steel moment resisting frame",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Ali Gharavi",
+        "Sayed Rasoul Mirghaderi"
+      ],
+      "year": 2018,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "145",
+      "pages": "438-448",
+      "doi": "10.1016/j.jcsr.2018.03.004"
+    },
+    {
+      "id": "numerical-study-on-factors-that-influence",
+      "title": "Numerical study on factors that influence the in‐plane drift capacity of unreinforced masonry walls",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Mohammad T. Nikoukalam",
+        "Katrin Beyer"
+      ],
+      "year": 2018,
+      "type": "journal",
+      "venue": "Earthquake Engineering &amp; Structural Dynamics",
+      "volume": "47",
+      "issue": "6",
+      "pages": "1440-1459",
+      "doi": "10.1002/eqe.3024"
+    },
+    {
+      "id": "two-novel-shear-fuses-in-moment-resisting-frames",
+      "title": "Two novel shear fuses in moment resisting frames",
+      "authors": [
+        "P. Rezazadeh Kalehbasti",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2018,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "144",
+      "pages": "198-210",
+      "doi": "10.1016/j.jcsr.2018.01.026"
+    },
+    {
+      "id": "shear-compression-tests-of-urm-walls-various-setups",
+      "title": "Shear-compression tests of URM walls: Various setups and their influence on experimental results",
+      "authors": [
+        "Bastian Valentin Wilding",
+        "Kiarash M. Dolatshahi",
+        "Katrin Beyer"
+      ],
+      "year": 2018,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "156",
+      "pages": "472-479",
+      "doi": "10.1016/j.engstruct.2017.11.057"
+    },
+    {
+      "id": "numerical-evaluation-of-steel-moment-resisting-frames",
+      "title": "Numerical Evaluation of Steel Moment Resisting Frames with Improved Shear Performance by Slitting Middle of the Beam",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "A Gharavi",
+        "SR Mirghaderi",
+        "MT Nikoukalam"
+      ],
+      "year": 2018,
+      "type": "journal",
+      "venue": "Journal of Steel & Structure"
+    },
+    {
+      "id": "influence-of-load-history-on-the-force-displacement",
+      "title": "Influence of load history on the force-displacement response of in-plane loaded unreinforced masonry walls",
+      "authors": [
+        "Bastian Valentin Wilding",
+        "Kiarash M. Dolatshahi",
+        "Katrin Beyer"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "152",
+      "pages": "671-682",
+      "doi": "10.1016/j.engstruct.2017.09.038"
+    },
+    {
+      "id": "predictive-equations-for-shear-link-modeling-toward-collapse",
+      "title": "Predictive equations for shear link modeling toward collapse",
+      "authors": [
+        "Omid Moammer",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "151",
+      "pages": "599-612",
+      "doi": "10.1016/j.engstruct.2017.08.052"
+    },
+    {
+      "id": "double-reduced-beam-section-connection",
+      "title": "Double reduced beam section connection",
+      "authors": [
+        "Mohamad A. Morshedi",
+        "Kiarash M. Dolatshahi",
+        "Shervin Maleki"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "138",
+      "pages": "283-297",
+      "doi": "10.1016/j.jcsr.2017.07.013"
+    },
+    {
+      "id": "coreless-self-centering-braces-as-retrofitting-devices",
+      "title": "Coreless self-centering braces as retrofitting devices in steel structures",
+      "authors": [
+        "Mohammad Attari Dezfuli",
+        "Kiarash M. Dolatshahi",
+        "Massood Mofid",
+        "Soheil Sadeghi Eshkevari"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "133",
+      "pages": "485-498",
+      "doi": "10.1016/j.jcsr.2017.02.017"
+    },
+    {
+      "id": "shear-slotted-bolted-connection",
+      "title": "Shear slotted bolted connection",
+      "authors": [
+        "Mohammad T. Nikoukalam",
+        "S.r. Mirghaderi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "The Structural Design of Tall and Special Buildings",
+      "volume": "26",
+      "issue": "3",
+      "pages": "e1313",
+      "doi": "10.1002/tal.1313"
+    },
+    {
+      "id": "application-of-endurance-time-analysis-in-seismic-evaluation",
+      "title": "Application of Endurance Time Analysis in Seismic Evaluation of an Unreinforced Masonry Monument",
+      "authors": [
+        "Alireza A. Chiniforush",
+        "Homayoon Estekanchi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "Journal of Earthquake Engineering",
+      "volume": "21",
+      "issue": "2",
+      "pages": "181-202",
+      "doi": "10.1080/13632469.2016.1160008"
+    },
+    {
+      "id": "influence-of-the-loading-history",
+      "title": "Influence of the loading history on the in-plane force-displacement response of URM walls",
+      "authors": [
+        "Bastian Wilding",
+        "Kiarash M. Dolatshahi",
+        "Katrin Beyer"
+      ],
+      "year": 2017,
+      "type": "conference",
+      "venue": "Proceedings of the 13th Canadian Masonry Symposium"
+    },
+    {
+      "id": "seismic-assessment-of-uplift-allowed-soil-structure-systems",
+      "title": "Seismic Assessment of Uplift Allowed Soil–structure Systems with Deteriorating Behavior",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "A Vafaie",
+        "Kamyar Kildashti",
+        "MJ Hamidia"
+      ],
+      "year": 2017,
+      "type": "conference",
+      "venue": "16th World Conference on Earthquake Engineering, 1967 (Abstract ID)",
+      "pages": "1-9"
+    },
+    {
+      "id": "seismic-soil-pile-interaction-considering-nonlinear-soil-column",
+      "title": "Seismic soil-pile interaction considering nonlinear soil column behavior in saturated and dry soil conditions",
+      "authors": [
+        "Mohammad Moeini",
+        "Mehrdad Ghyabi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "International Journal of Geotechnical and Geological Engineering",
+      "volume": "11",
+      "issue": "2",
+      "pages": "188-194"
+    },
+    {
+      "id": "inverse-vibration-technique-for-structural-health-monitoring",
+      "title": "Inverse vibration technique for structural health monitoring of offshore jacket platforms",
+      "authors": [
+        "M. Hassan Haeri",
+        "Alireza Lotfi",
+        "Kiarash M. Dolatshahi",
+        "Ali Akbar Golafshani"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "Applied Ocean Research",
+      "volume": "62",
+      "pages": "181-198",
+      "doi": "10.1016/j.apor.2016.11.010"
+    },
+    {
+      "id": "optimized-design-procedure-for-coupling-panels-in-steel",
+      "title": "Optimized design procedure for coupling panels in steel plate shear walls",
+      "authors": [
+        "Soheil Sadeghi Eshkevari",
+        "Kiarash M. Dolatshahi",
+        "Massood Mofid"
+      ],
+      "year": 2017,
+      "type": "journal",
+      "venue": "The Structural Design of Tall and Special Buildings",
+      "volume": "26",
+      "issue": "1",
+      "pages": "e1301",
+      "doi": "10.1002/tal.1301"
+    },
+    {
+      "id": "a-case-study-on-the-soil-pile-structure",
+      "title": "A case study on the soil–pile–structure interaction of a long span arched structure",
+      "authors": [
+        "Kamyar Kildashti",
+        "Kiarash M. Dolatshahi",
+        "Rasoul Mirghaderi"
+      ],
+      "year": 2016,
+      "type": "journal",
+      "venue": "Structure and Infrastructure Engineering",
+      "volume": "12",
+      "issue": "12",
+      "pages": "1614-1633",
+      "doi": "10.1080/15732479.2016.1153665"
+    },
+    {
+      "id": "multi-directional-response-of-unreinforced-masonry-walls-experimental",
+      "title": "Multi‐directional response of unreinforced masonry walls: experimental and computational investigations",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amjad J. Aref"
+      ],
+      "year": 2016,
+      "type": "journal",
+      "venue": "Earthquake Engineering &amp; Structural Dynamics",
+      "volume": "45",
+      "issue": "9",
+      "pages": "1427-1449",
+      "doi": "10.1002/eqe.2714"
+    },
+    {
+      "id": "experimental-evaluation-of-steel-moment-resisting-frames",
+      "title": "Experimental Evaluation of Steel Moment Resisting Frames with a Nonlinear Shear Fuse",
+      "authors": [
+        "F. Mahmoudi",
+        "Kiarash M. Dolatshahi",
+        "M. Mahsuli",
+        "A. Shahmohammadi",
+        "M. T. Nikoukalam"
+      ],
+      "year": 2016,
+      "type": "conference",
+      "venue": "Geotechnical and Structural Engineering Congress 2016",
+      "pages": "624-634",
+      "doi": "10.1061/9780784479742.052"
+    },
+    {
+      "id": "health-monitoring-of-offshore-platform-in-the-persian-gulf-using-inverse-vibration",
+      "title": "Health Monitoring of an Offshore Platform in the Persian Gulf Using Inverse Vibration Techniques",
+      "authors": [
+        "M. Hassan Haeri",
+        "Kiarash M. Dolatshahi",
+        "M. Ali Dastan Diznab",
+        "Ali Akbar Golafshani"
+      ],
+      "year": 2016,
+      "type": "conference",
+      "venue": "International Conference on Coasts, Ports and Marine Structures (Icopmas), Ports & Maritime Organization",
+      "pages": "361-362"
+    },
+    {
+      "id": "development-of-structural-shear-fuse-in-moment-resisting",
+      "title": "Development of structural shear fuse in moment resisting frames",
+      "authors": [
+        "M.t. Nikoukalam",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2015,
+      "type": "journal",
+      "venue": "Journal of Constructional Steel Research",
+      "volume": "114",
+      "pages": "349-361",
+      "doi": "10.1016/j.jcsr.2015.08.008"
+    },
+    {
+      "id": "analytical-study-of-moment-resisting-frames-retrofitted",
+      "title": "Analytical Study of Moment-Resisting Frames Retrofitted with Shear Slotted Bolted Connection",
+      "authors": [
+        "Mohammad Taghi Nikoukalam",
+        "Seyed Rasoul Mirghaderi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2015,
+      "type": "journal",
+      "venue": "Journal of Structural Engineering",
+      "volume": "141",
+      "issue": "11",
+      "pages": "04015019",
+      "doi": "10.1061/(asce)st.1943-541x.0001244"
+    },
+    {
+      "id": "out-of-plane-strength-reduction-of-unreinforced-masonry",
+      "title": "Out‐of‐plane strength reduction of unreinforced masonry walls because of in‐plane damages",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Mohammad Yekrangnia"
+      ],
+      "year": 2015,
+      "type": "journal",
+      "venue": "Earthquake Engineering &amp; Structural Dynamics",
+      "volume": "44",
+      "issue": "13",
+      "pages": "2157-2176",
+      "doi": "10.1002/eqe.2574"
+    },
+    {
+      "id": "mechanical-behavior-of-electrical-hollow-composite-post-insulators",
+      "title": "Mechanical behavior of electrical hollow composite post insulators: Experimental and analytical study",
+      "authors": [
+        "Siamak Epackachi",
+        "Kiarash M. Dolatshahi",
+        "Nicholas D. Oliveto",
+        "Andrei M. Reinhorn"
+      ],
+      "year": 2015,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "93",
+      "pages": "129-141",
+      "doi": "10.1016/j.engstruct.2015.03.013"
+    },
+    {
+      "id": "interaction-curves-for-in-plane-and-out",
+      "title": "Interaction Curves for In-Plane and Out-of-Plane Behaviors of Unreinforced Masonry Walls",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amjad J. Aref",
+        "Andrew S. Whittaker"
+      ],
+      "year": 2015,
+      "type": "journal",
+      "venue": "Journal of Earthquake Engineering",
+      "volume": "19",
+      "issue": "1",
+      "pages": "60-84",
+      "doi": "10.1080/13632469.2014.946571"
+    },
+    {
+      "id": "bidirectional-behavior-of-unreinforced-masonry-walls",
+      "title": "Bidirectional behavior of unreinforced masonry walls",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amjad J. Aref",
+        "Mohammad Yekrangnia"
+      ],
+      "year": 2014,
+      "type": "journal",
+      "venue": "Earthquake Engineering &amp; Structural Dynamics",
+      "volume": "43",
+      "issue": "15",
+      "pages": "2377-2397",
+      "doi": "10.1002/eqe.2455"
+    },
+    {
+      "id": "a-study-of-multi-directional-response-of-unreinforced",
+      "title": "A Study of Multi-Directional Response of Unreinforced Masonry Walls",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amjad Aref",
+        "Mohammad Yekrangnia"
+      ],
+      "year": 2014,
+      "type": "conference",
+      "venue": "Second European Conference on Earthquake Engineering and Seismology",
+      "pages": "25-29"
+    },
+    {
+      "id": "analytical-study-of-shear-slotted-bolted-connection",
+      "title": "Analytical study of shear slotted bolted connection in moment resisting frames",
+      "authors": [
+        "MT Nikoukalam",
+        "SR Mirghaderi",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2014,
+      "type": "conference",
+      "venue": "Proceedings of the NCEE"
+    },
+    {
+      "id": "on-the-influence-of-in-plane-damages",
+      "title": "On the Influence of In-plane Damages on the Out-of-plane Behavior of Unreinforced Masonry Structures",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Mohammad Yekrangnia",
+        "Alireza Mahdizadeh"
+      ],
+      "year": 2014,
+      "type": "conference",
+      "venue": "Tenth U.S. National Conference on Earthquake Engineering",
+      "volume": "10"
+    },
+    {
+      "id": "inverse-vibration-problem-for-un-damped-3-dimensional",
+      "title": "Inverse vibration problem for un-damped 3-dimensional multi-story shear building models",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Fayaz R. Rofooei"
+      ],
+      "year": 2014,
+      "type": "journal",
+      "venue": "Journal of Sound and Vibration",
+      "volume": "333",
+      "issue": "1",
+      "pages": "99-113",
+      "doi": "10.1016/j.jsv.2013.08.045"
+    },
+    {
+      "id": "finite-element-investigation-of-moment-resisting-frames",
+      "title": "Finite element investigation of moment resisting frames with a new shear structural fuse",
+      "authors": [
+        "MT Nikoukalam",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2014,
+      "type": "conference",
+      "venue": "Second European Conference on Earthquake Engineering and Seismology (2ECEES), Istanbul, Turkey",
+      "pages": "1-11"
+    },
+    {
+      "id": "a-three-dimensional-cyclic-meso-scale-numerical-procedure",
+      "title": "A three-dimensional cyclic meso-scale numerical procedure for simulation of unreinforced masonry structures",
+      "authors": [
+        "Amjad J. Aref",
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2013,
+      "type": "journal",
+      "venue": "Computers &amp; Structures",
+      "volume": "120",
+      "pages": "9-23",
+      "doi": "10.1016/j.compstruc.2013.01.012"
+    },
+    {
+      "id": "computational-analytical-and-experimental-modeling-of-masonry-structures",
+      "title": "Computational, analytical and experimental modeling of masonry structures",
+      "authors": [
+        "Kiarash M. Dolatshahi"
+      ],
+      "year": 2012,
+      "type": "thesis",
+      "venue": "State University of New York at Buffalo"
+    },
+    {
+      "id": "two-dimensional-computational-framework-of-meso-scale-rigid",
+      "title": "Two-dimensional computational framework of meso-scale rigid and line interface elements for masonry structures",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amjad J. Aref"
+      ],
+      "year": 2011,
+      "type": "journal",
+      "venue": "Engineering Structures",
+      "volume": "33",
+      "issue": "12",
+      "pages": "3657-3667",
+      "doi": "10.1016/j.engstruct.2011.07.030"
+    },
+    {
+      "id": "three-dimensional-modeling-of-masonry-structures-and-interaction",
+      "title": "Three dimensional modeling of masonry structures and interaction of in-plane and out-of-plane deformation of masonry walls",
+      "authors": [
+        "Kiarash M. Dolatshahi",
+        "Amjad J Aref"
+      ],
+      "year": 2011,
+      "type": "conference",
+      "venue": "Engineering mechanics institute conference"
+    }
+  ]
+}

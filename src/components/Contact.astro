@@ -1,0 +1,38 @@
+---
+import { profile } from '../lib/content';
+import Section from './Section.astro';
+import ProfileLinks from './ProfileLinks.astro';
+
+interface Props {
+  /** Also list the academic profile links with names (About page). */
+  showProfiles?: boolean;
+}
+const { showProfiles = false } = Astro.props;
+
+const { contact } = profile;
+const telHref = contact.telephone ? `tel:${contact.telephone.replace(/[^+\d]/g, '')}` : undefined;
+---
+
+<Section id="contact" title="Contact">
+  <div class="contact-grid">
+    <address class="contact-address">
+      <p class="contact-name">{profile.name.display}</p>
+      <p>{profile.department}</p>
+      <p>{profile.institution.name}</p>
+      <p>{profile.location}</p>
+    </address>
+    <dl class="contact-list">
+      <dt>Email</dt>
+      <dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd>
+      {contact.office && <><dt>Office</dt><dd>{contact.office}</dd></>}
+      {contact.telephone && <><dt>Telephone</dt><dd><a class="quiet-link" href={telHref}>{contact.telephone}</a></dd></>}
+      {contact.fax && <><dt>Fax</dt><dd>{contact.fax}</dd></>}
+    </dl>
+    {showProfiles && profile.profiles.length > 0 && (
+      <div class="contact-profiles">
+        <h3 class="subsection-title">Academic profiles</h3>
+        <ProfileLinks variant="labeled" />
+      </div>
+    )}
+  </div>
+</Section>

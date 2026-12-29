@@ -1,0 +1,103 @@
+---
+import { profile, site } from '../lib/content';
+import { withBase } from '../lib/url';
+import Logo from './Logo.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+// Active state is decided at build time from the page being rendered.
+const current = Astro.url.pathname.replace(/\/?$/, '/');
+const items = site.navigation.map((item) => {
+  const href = withBase(item.href);
+  return { ...item, href, active: current === href || current.startsWith(href) };
+});
+---
+
+<header class="site-header">
+  <div class="page header-inner">
+    <a class="brand" href={withBase('/')} aria-label={`${profile.name.display}, home`}>
+      <Logo height={30} />
+      <span>{profile.name.display}</span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul class="nav-list">
+        {
+          items.map((item) => (
+            <li>
+              <a class="nav-link" href={item.href} aria-current={item.active ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <ThemeToggle />
+      <button
+        type="button"
+        class="icon-button menu-button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Open menu"
+        data-menu-button
+      >
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 8h16M4 16h16" />
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-panel" id="mobile-nav" data-mobile-panel hidden>
+    <nav class="page" aria-label="Primary (mobile)">
+      <ul class="mobile-list">
+        {
+          items.map((item) => (
+            <li>
+              <a class="mobile-link" href={item.href} aria-current={item.active ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<noscript>
+  <style>
+    .mobile-panel[hidden] { display: block; }
+  </style>
+</noscript>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-menu-button]');
+  const panel = document.querySelector<HTMLElement>('[data-mobile-panel]');
+
+  const setOpen = (open: boolean) => {
+    if (!button || !panel) return;
+    button.setAttribute('aria-expanded', String(open));
+    button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    panel.hidden = !open;
+  };
+
+  button?.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+  panel?.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && button?.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      button.focus();
+    }
+  });
+  window.matchMedia('(min-width: 52rem)').addEventListener('change', (e) => {
+    if (e.matches) setOpen(false);
+  });
+</script>

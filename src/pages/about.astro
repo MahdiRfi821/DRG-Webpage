@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import Timeline from '../components/Timeline.astro';
+import Contact from '../components/Contact.astro';
+import Rich from '../components/Rich.astro';
+import { educationTimeline, positionTimeline, profile, research, site } from '../lib/content';
+import { withBase } from '../lib/url';
+
+const meta = site.pages.about;
+const education = educationTimeline();
+const appointments = positionTimeline('appointment');
+const administrative = positionTimeline('administrative');
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/about/">
+  <div class="page">
+    <PageHeader title={meta.title} lede={meta.lede} />
+
+    <Section id="biography" title="Biography">
+      <div class="prose">
+        {profile.biography.map((p) => <p><Rich text={p} /></p>)}
+      </div>
+    </Section>
+
+    {
+      education.length > 0 && (
+        <Section id="education" title="Education">
+          <Timeline entries={education} />
+        </Section>
+      )
+    }
+
+    {
+      appointments.length > 0 && (
+        <Section id="appointments" title="Academic appointments">
+          <Timeline entries={appointments} />
+        </Section>
+      )
+    }
+
+    {
+      administrative.length > 0 && (
+        <Section id="administrative" title="Administrative responsibilities">
+          <Timeline entries={administrative} />
+        </Section>
+      )
+    }
+
+    {
+      profile.awards.length > 0 && (
+        <Section id="awards" title="Awards and honors">
+          <ul class="rows">
+            {profile.awards.map((a) => (
+              <li class="row">
+                <span class="row-when">{a.year}</span>
+                <p class="row-label"><Rich text={a.title} /></p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )
+    }
+
+    <Section id="research-interests" title="Research interests">
+      <ul class="plain-list">
+        {research.interests.map((i) => <li>{i.title}</li>)}
+      </ul>
+      <p class="section-footnote"><a href={withBase('/research/')}>Research areas</a></p>
+    </Section>
+
+    {
+      profile.technicalReviewer.length > 0 && (
+        <Section id="technical-reviewer" title="Technical reviewer">
+          <ul class="journal-list">
+            {profile.technicalReviewer.map((j) => <li><Rich text={j} /></li>)}
+          </ul>
+        </Section>
+      )
+    }
+
+    <Contact showProfiles />
+  </div>
+</BaseLayout>

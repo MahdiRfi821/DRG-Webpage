@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import { findImage, isSvg } from '../lib/images';
+import { site } from '../lib/content';
+
+interface Props {
+  /** Rendered height in CSS pixels. */
+  height: number;
+  class?: string;
+}
+const { height, class: className } = Astro.props;
+const meta = findImage(site.logo.src);
+---
+
+{
+  meta && (
+    <span class:list={['logo-plate', className]}>
+      {isSvg(meta) ? (
+        <img src={meta.src} alt={site.logo.alt} width={Math.round((meta.width / meta.height) * height)} height={height} style={`height:${height}px`} />
+      ) : (
+        <Image src={meta} alt={site.logo.alt} height={height * 2} width={Math.round((meta.width / meta.height) * height * 2)} format="webp" style={`height:${height}px`} />
+      )}
+    </span>
+  )
+}

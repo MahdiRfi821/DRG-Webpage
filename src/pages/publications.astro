@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import PublicationBrowser from '../components/PublicationBrowser.astro';
+import { site } from '../lib/content';
+
+const meta = site.pages.publications;
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/publications/">
+  <div class="page">
+    <PageHeader title={meta.title} lede={meta.lede} />
+    <div class="page-body">
+      <PublicationBrowser />
+    </div>
+  </div>
+</BaseLayout>

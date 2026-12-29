@@ -1,0 +1,134 @@
+{
+  "courses": [
+    {
+      "id": "structural-analysis-1",
+      "title": "Structural Analysis I",
+      "level": "undergraduate",
+      "terms": [
+        "Fall 2012",
+        "Spring 2014",
+        "Spring 2015",
+        "Spring 2017",
+        "Spring 2019",
+        "Fall 2019"
+      ]
+    },
+    {
+      "id": "structural-analysis-2",
+      "title": "Structural Analysis II",
+      "level": "undergraduate",
+      "terms": [
+        "Spring 2013",
+        "Fall 2013",
+        "Fall 2014",
+        "Fall 2015",
+        "Spring 2016",
+        "Fall 2018",
+        "Fall 2019",
+        "Spring 2020"
+      ]
+    },
+    {
+      "id": "design-of-reinforced-concrete-structures-1",
+      "title": "Design of Reinforced Concrete Structures I",
+      "level": "undergraduate",
+      "terms": [
+        "Fall 2013",
+        "Fall 2014",
+        "Fall 2017",
+        "Fall 2020",
+        "Fall 2021",
+        "Fall 2023",
+        "Fall 2024",
+        "Fall 2025",
+        "Fall 2026"
+      ],
+      "url": "https://armanhajmohammadi.github.io/RCSD-Website/",
+      "materials": [
+        { "type": "syllabus", "label": "Syllabus (PDF)", "url": "/files/teaching/dynamics-syllabus.pdf" },
+        { "type": "lecture-notes", "label": "Lecture notes, part 1", "url": "/files/teaching/dynamics-notes-1.pdf" },
+        { "type": "homework", "label": "Homework 1", "url": "https://example.org/hw1" },
+        { "type": "supplementary", "label": "Reading list", "url": "https://example.org/reading" }
+      ]
+    },
+    {
+      "id": "design-of-reinforced-concrete-structures-2",
+      "title": "Design of Reinforced Concrete Structures II",
+      "level": "undergraduate",
+      "terms": [
+        "Spring 2018",
+        "Spring 2021",
+        "Spring 2022",
+        "Spring 2024"
+      ]
+    },
+    {
+      "id": "project-of-concrete-structures",
+      "title": "Project of Concrete Structures",
+      "level": "undergraduate",
+      "terms": [
+        "Fall 2014"
+      ]
+    },
+    {
+      "id": "seismic-design-of-concrete-structures",
+      "title": "Seismic Design of Concrete Structures (Ebne Sina Afghan students)",
+      "level": "undergraduate",
+      "terms": [
+        "Summer 2017",
+        "Summer 2019"
+      ]
+    },
+    {
+      "id": "advanced-engineering-mathematics",
+      "title": "Advanced Engineering Mathematics",
+      "level": "graduate",
+      "terms": [
+        "Spring 2013",
+        "Fall 2013",
+        "Fall 2015",
+        "Fall 2017",
+        "Fall 2018",
+        "Fall 2019",
+        "Fall 2021",
+        "Fall 2023",
+        "Fall 2024"
+      ]
+    },
+    {
+      "id": "dynamics-of-structures",
+      "title": "Dynamics of Structures",
+      "level": "graduate",
+      "terms": [
+        "Fall 2014",
+        "Fall 2020"
+      ]
+    },
+    {
+      "id": "nonlinear-modeling-of-structures-and-materials",
+      "title": "Nonlinear Modeling of Structures and Materials",
+      "level": "graduate",
+      "terms": [
+        "Spring 2014",
+        "Spring 2015",
+        "Spring 2016",
+        "Fall 2016",
+        "Spring 2017",
+        "Spring 2018",
+        "Spring 2019",
+        "Spring 2020",
+        "Spring 2021",
+        "Spring 2022",
+        "Spring 2024"
+      ]
+    },
+    {
+      "id": "structural-response-under-earthquake-ground-motions",
+      "title": "Structural Response under Earthquake Ground Motion (UCLA)",
+      "level": "graduate",
+      "terms": [
+        "Spring 2023"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+---
+import type { NewsItem } from '../types/content';
+import { categoryLabel, formatDate } from '../lib/format';
+import { findPublication, publicationLink } from '../lib/content';
+import { findImage } from '../lib/images';
+import { externalAttrs, isExternal, resolveHref } from '../lib/url';
+import Photo from './Photo.astro';
+import Rich from './Rich.astro';
+
+interface Props {
+  item: NewsItem;
+}
+const { item } = Astro.props;
+
+const related = item.relatedPublication ? findPublication(item.relatedPublication) : undefined;
+const relatedUrl = related ? publicationLink(related) : undefined;
+const links = [
+  ...item.links,
+  ...(relatedUrl ? [{ label: 'Related publication', url: relatedUrl }] : []),
+].map((l) => ({ ...l, url: resolveHref(l.url) }));
+
+// A listed image that does not exist is skipped (the news item still shows) and reported in the build log.
+const imageFound = item.image ? !!findImage(item.image.src) : false;
+if (item.image && !imageFound) {
+  console.warn(
+    `[news] "${item.id}": image "${item.image.src}" not found. Put the file at src/assets/images/${item.image.src}.webp (or .jpg/.png); the item is shown without it.`,
+  );
+}
+const image = imageFound ? item.image : undefined;
+---
+
+<article class:list={['news-item', { 'has-image': !!image }]} id={`news-${item.id}`}>
+  <div class="news-body">
+    <p class="news-meta">
+      <time datetime={item.date}>{formatDate(item.date, item.displayDate)}</time>
+      <span class="news-category">{categoryLabel(item.category)}</span>
+    </p>
+    <h3 class="news-title"><Rich text={item.title} /></h3>
+    <p class="news-summary"><Rich text={item.summary} /></p>
+    {
+      item.details && (
+        <details>
+          <summary>More</summary>
+          <p><Rich text={item.details} /></p>
+        </details>
+      )
+    }
+    {
+      links.length > 0 && (
+        <ul class="news-links">
+          {links.map((l) => (
+            <li>
+              <a href={l.url} {...externalAttrs(l.url)}>
+                {l.label}
+                {isExternal(l.url) && <span class="sr-only"> (opens in a new tab)</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+  {
+    image && (
+      <figure class="news-photo">
+        <Photo image={image} widths={[168, 336, 504]} sizes="(min-width: 40rem) 10.5rem, 16rem" />
+        {image.caption && <figcaption>{image.caption}</figcaption>}
+      </figure>
+    )
+  }
+</article>

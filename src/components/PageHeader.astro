@@ -1,0 +1,21 @@
+---
+import Breadcrumbs from './Breadcrumbs.astro';
+
+interface Crumb {
+  label: string;
+  href?: string;
+}
+interface Props {
+  title: string;
+  lede?: string;
+  /** Trail between "Home" and this page, e.g. [{ label: 'Research', href: '/research/' }]. */
+  crumbs?: Crumb[];
+}
+const { title, lede, crumbs = [] } = Astro.props;
+---
+
+<header class="page-header">
+  <Breadcrumbs items={[...crumbs, { label: title }]} />
+  <h1 class="page-title">{title}</h1>
+  {lede && <p class="page-lede">{lede}</p>}
+</header>

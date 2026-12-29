@@ -1,0 +1,30 @@
+---
+import { highlights } from '../lib/content';
+import { withBase } from '../lib/url';
+import Section from './Section.astro';
+import Rich from './Rich.astro';
+
+const items = highlights();
+---
+
+<Section id="highlights" title="Academic highlights">
+  <ul class="rows">
+    {
+      items.map((h) => (
+        <li class="row">
+          <span class="row-when">{h.period}</span>
+          <div>
+            <p class="row-label">
+              <Rich text={h.label} />
+              {h.note && <span class="row-note">, {h.note.toLowerCase()}</span>}
+            </p>
+            <p class="row-detail">
+              {h.url ? <a class="quiet-link" href={h.url}>{h.organization}</a> : h.organization}
+            </p>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="section-footnote"><a href={withBase('/about/')}>Full background</a></p>
+</Section>

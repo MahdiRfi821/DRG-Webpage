@@ -1,0 +1,86 @@
+---
+import { initials } from '../lib/format';
+import { externalAttrs, resolveHref } from '../lib/url';
+import Photo from './Photo.astro';
+
+interface Props {
+  name: string;
+  /** Path inside src/assets/images. */
+  photo?: string;
+  photoFocal?: string;
+  /** Lines under the name: position, course, term … */
+  lines?: string[];
+  /** Teaching-assistant style groups: a course with the semesters served. */
+  assignments?: { course: string; semesters: string[] }[];
+  topic?: { label: string; text: string };
+  interests?: string[];
+  publications?: { id: string; title: string; year?: number }[];
+  links?: { label: string; url: string }[];
+  expectedPhoto?: string;
+}
+const { name, photo, photoFocal, lines = [], assignments = [], topic, interests = [], publications = [], links = [], expectedPhoto } = Astro.props;
+---
+
+<article class="card person">
+  <Photo
+    image={photo ? { src: photo, alt: `Photograph of ${name}`, focal: photoFocal } : undefined}
+    expectedFile={expectedPhoto}
+    monogram={initials(name)}
+    widths={[240, 360, 480]}
+    sizes="(min-width: 56rem) 16rem, (min-width: 30rem) 45vw, 90vw"
+    class="person-photo"
+  />
+  <div class="card-body">
+    <h3 class="card-title">{name}</h3>
+    {lines.map((l, i) => <p class:list={['person-line', { first: i === 0 }]}>{l}</p>)}
+    {
+      assignments.length > 0 && (
+        <div class="assignments">
+          {assignments.map((a) => (
+            <div class="assignment">
+              <p class="assignment-course">{a.course}</p>
+              <p class="assignment-terms"><span class="meta-label">{a.semesters.length > 1 ? 'Semesters' : 'Semester'}</span> {a.semesters.join(', ')}</p>
+            </div>
+          ))}
+        </div>
+      )
+    }
+    {topic && <p class="person-topic"><span>{topic.label}</span> {topic.text}</p>}
+    {
+      interests.length > 0 && (
+        <ul class="keywords" aria-label="Research interests">
+          {interests.map((k) => <li>{k}</li>)}
+        </ul>
+      )
+    }
+    {
+      publications.length > 0 && (
+        <div class="card-block">
+          <h4>Publications</h4>
+          <ul>
+            {publications.map((p) => (
+              <li>
+                <a href={resolveHref(`/publications/#pub-${p.id}`)}>{p.title}</a>
+                {p.year && <span class="card-date">{p.year}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
+    {
+      links.length > 0 && (
+        <ul class="card-links">
+          {links.map((l) => (
+            <li>
+              <a href={resolveHref(l.url)} {...externalAttrs(l.url)}>
+                {l.label}
+                {l.url.startsWith('http') && <span class="sr-only"> (opens in a new tab)</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</article>

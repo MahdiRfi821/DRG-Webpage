@@ -1,0 +1,128 @@
+---
+import { allPublications } from '../lib/content';
+import { publicationTypeLabels } from '../lib/format';
+import PublicationEntry from './PublicationEntry.astro';
+
+const years = [...new Set(allPublications.map((p) => p.year).filter((y): y is number => !!y))].sort((a, b) => b - a);
+const types = [...new Set(allPublications.map((p) => p.type))];
+const total = allPublications.length;
+---
+
+{
+  total === 0 ? (
+    <p class="empty-note">
+      The publication list is not available on this site yet. For a current list of publications, please write to the email address on the About page.
+    </p>
+  ) : (
+    <div class="pub-browser" data-pub-browser>
+      <form class="pub-controls" role="search" aria-label="Search and filter publications" onsubmit="return false">
+        <div class="field field-search">
+          <label for="pub-q">Search</label>
+          <input id="pub-q" type="search" placeholder="Title, author, journal or keyword" autocomplete="off" data-q />
+        </div>
+        <div class="field">
+          <label for="pub-type">Type</label>
+          <select id="pub-type" data-type>
+            <option value="">All types</option>
+            {types.map((t) => <option value={t}>{publicationTypeLabels[t]}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="pub-year">Year</label>
+          <select id="pub-year" data-year>
+            <option value="">All years</option>
+            {years.map((y) => <option value={String(y)}>{y}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="pub-sort">Sort by</label>
+          <select id="pub-sort" data-sort>
+            <option value="year-desc">Year, newest first</option>
+            <option value="year-asc">Year, oldest first</option>
+            <option value="title-asc">Title, A to Z</option>
+            <option value="title-desc">Title, Z to A</option>
+          </select>
+        </div>
+        <button type="button" class="text-button" data-reset>Reset</button>
+      </form>
+
+      <p class="pub-count" role="status" aria-live="polite" data-count>
+        {total} {total === 1 ? 'publication' : 'publications'}
+      </p>
+
+      <ul class="rows pub-list" data-list>
+        {allPublications.map((p) => <PublicationEntry publication={p} />)}
+      </ul>
+
+      <p class="empty-note" data-empty hidden>
+        No publications match the current search and filters. <button type="button" class="text-button" data-reset>Clear them</button>
+      </p>
+    </div>
+  )
+}
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-pub-browser]');
+  if (root) {
+    const q = root.querySelector<HTMLInputElement>('[data-q]')!;
+    const type = root.querySelector<HTMLSelectElement>('[data-type]')!;
+    const year = root.querySelector<HTMLSelectElement>('[data-year]')!;
+    const sort = root.querySelector<HTMLSelectElement>('[data-sort]')!;
+    const list = root.querySelector<HTMLUListElement>('[data-list]')!;
+    const count = root.querySelector<HTMLElement>('[data-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const items = Array.from(list.querySelectorAll<HTMLLIElement>(':scope > li'));
+    const total = items.length;
+
+    const noun = (n: number) => (n === 1 ? 'publication' : 'publications');
+    const yearOf = (el: HTMLElement) => Number(el.dataset.year) || 0;
+    const titleOf = (el: HTMLElement) => el.dataset.title ?? '';
+
+    function update() {
+      const terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const el of items) {
+        const match =
+          terms.every((t) => (el.dataset.search ?? '').includes(t)) &&
+          (!type.value || el.dataset.type === type.value) &&
+          (!year.value || el.dataset.year === year.value);
+        el.hidden = !match;
+        if (match) shown++;
+      }
+
+      const ordered = [...items].sort((a, b) => {
+        switch (sort.value) {
+          case 'year-asc':
+            // entries without a year sort last in both directions
+            return (yearOf(a) || 9999) - (yearOf(b) || 9999) || titleOf(a).localeCompare(titleOf(b));
+          case 'title-asc':
+            return titleOf(a).localeCompare(titleOf(b));
+          case 'title-desc':
+            return titleOf(b).localeCompare(titleOf(a));
+          default:
+            return yearOf(b) - yearOf(a) || titleOf(a).localeCompare(titleOf(b));
+        }
+      });
+      ordered.forEach((el) => list.appendChild(el));
+
+      const filtered = shown !== total;
+      count.textContent = filtered ? `${shown} of ${total} ${noun(total)}` : `${total} ${noun(total)}`;
+      empty.hidden = shown !== 0;
+      list.hidden = shown === 0;
+    }
+
+    function reset() {
+      q.value = '';
+      type.value = '';
+      year.value = '';
+      sort.value = 'year-desc';
+      update();
+      q.focus();
+    }
+
+    q.addEventListener('input', update);
+    [type, year, sort].forEach((c) => c.addEventListener('change', update));
+    root.querySelectorAll('[data-reset]').forEach((b) => b.addEventListener('click', reset));
+    update();
+  }
+</script>

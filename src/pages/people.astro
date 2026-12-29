@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import PersonProfile from '../components/PersonProfile.astro';
+import { peopleIn, personCategories, site } from '../lib/content';
+
+const meta = site.pages.people;
+const groups = personCategories
+  .map((c) => ({ ...c, members: peopleIn(c.id) }))
+  .filter((g) => g.members.length > 0);
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/people/">
+  <div class="page">
+    <PageHeader title={meta.title} lede={meta.lede} />
+
+    {
+      groups.length === 0 ? (
+        <p class="empty-note page-body">No group members are listed on this site at present.</p>
+      ) : (
+        <div class="people" data-people data-view="detailed">
+          <script is:inline>
+            // Restore the visitor's last view before first paint (no flicker)
+            (function () {
+              try {
+                var v = localStorage.getItem('people-view');
+                if (v === 'compact' || v === 'detailed') document.currentScript.parentElement.dataset.view = v;
+              } catch (e) {}
+            })();
+          </script>
+
+          <div class="people-toolbar" data-toolbar>
+            <div class="view-toggle" role="group" aria-label="Display mode">
+              <button type="button" data-view-button="detailed" aria-pressed="true">Detailed view</button>
+              <button type="button" data-view-button="compact" aria-pressed="false">Compact view</button>
+            </div>
+            <div class="field field-inline">
+              <label for="people-sort">Sort by</label>
+              <select id="people-sort" data-sort>
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+              </select>
+            </div>
+          </div>
+
+          {groups.map((g) => (
+            <Section id={`people-${g.id}`} title={g.title}>
+              <ul class="people-list" data-people-list>
+                {g.members.map((p, i) => <PersonProfile person={p} label={g.label} index={i} />)}
+              </ul>
+            </Section>
+          ))}
+        </div>
+      )
+    }
+  </div>
+</BaseLayout>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-people]');
+  if (root) {
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-view-button]'));
+    const sort = root.querySelector<HTMLSelectElement>('[data-sort]')!;
+    const lists = Array.from(root.querySelectorAll<HTMLUListElement>('[data-people-list]'));
+
+    const setView = (view: string, save = true) => {
+      root.dataset.view = view;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.viewButton === view)));
+      if (save) {
+        try {
+          localStorage.setItem('people-view', view);
+        } catch {
+          /* private mode: the choice lasts for this visit only */
+        }
+      }
+    };
+
+    // People without a start date always come last, in the order of people.json.
+    const applySort = () => {
+      const dir = sort.value === 'oldest' ? 1 : -1;
+      for (const list of lists) {
+        const items = Array.from(list.children) as HTMLElement[];
+        items.sort((a, b) => {
+          const ka = a.dataset.start ?? '';
+          const kb = b.dataset.start ?? '';
+          if (!ka && !kb) return Number(a.dataset.index) - Number(b.dataset.index);
+          if (!ka) return 1;
+          if (!kb) return -1;
+          return dir * ka.localeCompare(kb) || Number(a.dataset.index) - Number(b.dataset.index);
+        });
+        items.forEach((el) => list.appendChild(el));
+      }
+    };
+
+    setView(root.dataset.view ?? 'detailed', false);
+    buttons.forEach((b) => b.addEventListener('click', () => setView(b.dataset.viewButton!)));
+    sort.addEventListener('change', applySort);
+  }
+</script>

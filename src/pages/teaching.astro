@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import PersonCard from '../components/PersonCard.astro';
+import { allCourses, coursesByLevel, findCourse, site, sortTerms, teachingAssistants } from '../lib/content';
+import { externalAttrs, resolveHref } from '../lib/url';
+import type { Course, CourseMaterialType } from '../types/content';
+
+const meta = site.pages.teaching;
+const levels = [
+  { id: 'undergraduate' as const, title: 'Undergraduate' },
+  { id: 'graduate' as const, title: 'Graduate' },
+].map((l) => ({ ...l, courses: coursesByLevel(l.id) }));
+
+const materialLabels: Record<CourseMaterialType, string> = {
+  syllabus: 'Syllabus',
+  'lecture-notes': 'Lecture notes',
+  homework: 'Homework',
+  supplementary: 'Supplementary material',
+  link: 'Link',
+};
+const materialOrder = Object.keys(materialLabels) as CourseMaterialType[];
+
+const hasResources = (c: Course) => c.materials.length > 0 || !!c.url || !!c.description;
+const withResources = allCourses.filter(hasResources);
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/teaching/">
+  <div class="page">
+    <PageHeader title={meta.title} lede={meta.lede} />
+
+    <Section id="courses" title="Courses">
+      {
+        levels.map((level) =>
+          level.courses.length > 0 ? (
+            <div class="course-level">
+              <h3 class="level-title">{level.title}</h3>
+              <ul class="rows">
+                {level.courses.map((c) => (
+                  <li class="row course" id={`course-${c.id}`}>
+                    <p class="course-title">{c.title}</p>
+                    <ul class="terms" aria-label={`Semesters of ${c.title}`}>
+                      {c.terms.map((t) => <li>{t}</li>)}
+                    </ul>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null,
+        )
+      }
+    </Section>
+
+    <Section id="resources" title="Course materials and resources">
+      {
+        withResources.length === 0 ? (
+          <p class="empty-note">No course materials are listed on this site at present.</p>
+        ) : (
+          <div class="resource-list">
+            {withResources.map((c) => (
+              <article class="resource">
+                <h3 class="course-title">{c.title}</h3>
+                {c.description && <p class="resource-description">{c.description}</p>}
+                {(c.url || c.materials.length > 0) && (
+                  <ul class="material-list">
+                    {c.url && (
+                      <li>
+                        <span class="material-type">Course page</span>
+                        <a href={resolveHref(c.url)} {...externalAttrs(c.url)}>{c.title}</a>
+                      </li>
+                    )}
+                    {materialOrder.flatMap((type) =>
+                      c.materials
+                        .filter((m) => m.type === type)
+                        .map((m) => (
+                          <li>
+                            <span class="material-type">{materialLabels[type]}</span>
+                            <a href={resolveHref(m.url)} {...externalAttrs(m.url)}>{m.label}</a>
+                          </li>
+                        )),
+                    )}
+                  </ul>
+                )}
+              </article>
+            ))}
+          </div>
+        )
+      }
+    </Section>
+
+    <Section id="teaching-assistants" title="Teaching assistants">
+      {
+        teachingAssistants.length === 0 ? (
+          <p class="empty-note">No teaching assistants are listed on this site at present.</p>
+        ) : (
+          <div class="card-grid people-grid">
+            {teachingAssistants.map((a) => (
+              <PersonCard
+                name={a.name}
+                photo={a.photo}
+                photoFocal={a.photoFocal}
+                expectedPhoto={`teaching/ta-${a.id}.webp (1:1)`}
+                assignments={a.assignments.map((x) => ({
+                  course: findCourse(x.courseId)?.title ?? x.courseId,
+                  semesters: x.semesters.every((t) => /^(Spring|Summer|Fall) \d{4}$/.test(t)) ? sortTerms(x.semesters) : x.semesters,
+                }))}
+                links={a.url ? [{ label: 'Web page', url: a.url }] : []}
+              />
+            ))}
+          </div>
+        )
+      }
+    </Section>
+  </div>
+</BaseLayout>

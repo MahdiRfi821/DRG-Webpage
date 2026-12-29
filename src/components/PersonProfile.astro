@@ -1,0 +1,116 @@
+---
+/**
+ * One group member. The same markup serves both People views; the compact
+ * view simply hides the .pp-extra part with CSS.
+ */
+import type { Person } from '../types/content';
+import { findPublication, startKey } from '../lib/content';
+import { initials } from '../lib/format';
+import { externalAttrs, resolveHref } from '../lib/url';
+import Photo from './Photo.astro';
+import Rich from './Rich.astro';
+
+interface Props {
+  person: Person;
+  /** Default label for the category, e.g. "Ph.D. student". */
+  label: string;
+  /** Position in people.json, used as a stable tie-breaker when sorting. */
+  index: number;
+}
+const { person: p, label, index } = Astro.props;
+
+const l = p.links;
+const links = [
+  l.website && { label: 'Website', url: l.website },
+  l.scholar && { label: 'Google Scholar', url: l.scholar },
+  l.linkedin && { label: 'LinkedIn', url: l.linkedin },
+  l.github && { label: 'GitHub', url: l.github },
+  l.orcid && { label: 'ORCID', url: l.orcid },
+  ...l.other,
+].filter((x): x is { label: string; url: string } => !!x);
+
+const publications = p.publications.flatMap((id) => {
+  const pub = findPublication(id);
+  return pub ? [pub] : [];
+});
+const topicLabel = p.category === 'phd' || p.category === 'msc' ? 'Thesis' : 'Research topic';
+const period = (h: { start?: string; end?: string }) => (h.start && h.end ? (h.start === h.end ? h.start : `${h.start}–${h.end}`) : (h.start ?? h.end ?? ''));
+---
+
+<li class="person-profile" id={`person-${p.id}`} data-start={startKey(p)} data-index={index}>
+  <Photo
+    image={p.photo ? { src: p.photo, alt: `Photograph of ${p.name}`, focal: p.photoFocal } : undefined}
+    expectedFile={`people/person-${p.id}.webp (4:3)`}
+    monogram={initials(p.name)}
+    widths={[240, 400, 640]}
+    sizes="(min-width: 40rem) 16rem, 90vw"
+    class="pp-photo"
+  />
+  <div class="pp-body">
+    <h3 class="pp-name">{p.name}</h3>
+    <p class="pp-position">{p.position ?? label}</p>
+
+    <div class="pp-extra">
+      {
+        p.topic && (
+          <p class="pp-topic"><span class="meta-label">{topicLabel}</span> <Rich text={p.topic} /></p>
+        )
+      }
+      {
+        p.interests.length > 0 && (
+          <ul class="keywords" aria-label="Research interests">
+            {p.interests.map((k) => <li>{k}</li>)}
+          </ul>
+        )
+      }
+      {
+        p.history.length > 0 && (
+          <div class="card-block">
+            <h4>Academic history</h4>
+            <ul class="history">
+              {p.history.map((h) => (
+                <li>
+                  <p class="history-title">{h.title}</p>
+                  {(h.institution || period(h)) && (
+                    <p class="history-meta">{[h.institution, period(h)].filter(Boolean).join(', ')}</p>
+                  )}
+                  {h.thesisTitle && <p class="history-meta"><span class="meta-label">Thesis</span> <em><Rich text={h.thesisTitle} /></em></p>}
+                  {h.advisor && <p class="history-meta"><span class="meta-label">Advisor</span> {h.advisor}</p>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        publications.length > 0 && (
+          <div class="card-block">
+            <h4>Publications</h4>
+            <ul>
+              {publications.map((x) => (
+                <li>
+                  <a href={resolveHref(`/publications/#pub-${x.id}`)}>{x.title}</a>
+                  {x.year && <span class="card-date">{x.year}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        links.length > 0 && (
+          <ul class="card-links">
+            {links.map((x) => (
+              <li>
+                <a href={resolveHref(x.url)} {...externalAttrs(x.url)}>
+                  {x.label}
+                  {x.url.startsWith('http') && <span class="sr-only"> (opens in a new tab)</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </div>
+  </div>
+</li>

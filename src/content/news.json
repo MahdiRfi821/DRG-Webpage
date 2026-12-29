@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "epfl-nonlinear-structural-analysis-2016",
+      "title": "Co-teaching “Nonlinear Structural Analysis” at EPFL",
+      "date": "2016-09",
+      "displayDate": "Fall 2016",
+      "category": "course",
+      "summary": "Dr. Dolatshahi co-teaches the course “Nonlinear Structural Analysis” at EPFL, Switzerland, in Fall 2016."
+    },
+    {
+      "id": "shear-slotted-bolted-connection-2016",
+      "title": "“Shear Slotted Bolted Connection” accepted for publication",
+      "date": "2016-08",
+      "category": "paper",
+      "summary": "The paper entitled “Shear Slotted Bolted Connection” was accepted for publication in the Journal of Tall and Special Buildings."
+    },
+    {
+      "id": "masonry-structures-mceer-report-2016",
+      "title": "MCEER report on modeling of masonry structures",
+      "date": "2016-07",
+      "category": "report",
+      "summary": "The report “Computational, Analytical and Experimental Modeling of Masonry Structures” was published in MCEER."
+    },
+    {
+      "id": "coupling-panels-steel-plate-shear-walls-2016",
+      "title": "Paper on coupling panels in steel plate shear walls accepted",
+      "date": "2016-06",
+      "category": "paper",
+      "summary": "The paper entitled “Optimized Design Procedure for Innovative Coupling Panels in Steel Plate Shear Walls” was accepted for publication in the Journal of Tall and Special Buildings."
+    }
+  ]
+}

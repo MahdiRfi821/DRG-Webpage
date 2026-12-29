@@ -1,0 +1,70 @@
+---
+/**
+ * Compact introduction: a shallow banner carrying the name and affiliation,
+ * with the portrait overlapping its lower edge and the short biography beside it.
+ */
+import { profile, site } from '../lib/content';
+import { findImage } from '../lib/images';
+import { initials } from '../lib/format';
+import { withBase } from '../lib/url';
+import Logo from './Logo.astro';
+import Photo from './Photo.astro';
+import ProfileLinks from './ProfileLinks.astro';
+import Rich from './Rich.astro';
+
+const hasBanner = !!findImage(site.banner.src);
+---
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class:list={['hero-banner', { 'has-image': hasBanner }]}>
+    <Photo
+      image={site.banner}
+      expectedFile="banners/sharif-campus-banner.webp (2520 × 1080 px)"
+      widths={[768, 1200, 1600, 2000]}
+      sizes="(min-width: 76rem) 72rem, 100vw"
+      priority
+    />
+  </div>
+
+  <div class="hero-text">
+    <div>
+      <h1 class="hero-name" id="hero-title">{profile.name.full}</h1>
+      <div class="hero-affiliation">
+        <p class="role">{profile.title}</p>
+        <p>{profile.department}</p>
+        <p>
+          {
+            profile.institution.url ? (
+              <a href={profile.institution.url}>{profile.institution.name}</a>
+            ) : (
+              profile.institution.name
+            )
+          }
+        </p>
+        <p>{profile.location}</p>
+      </div>
+    </div>
+    <Logo height={48} class="hero-logo" />
+  </div>
+
+  <figure class="hero-portrait">
+    <Photo
+      image={profile.portrait}
+      expectedFile="profile/kiarash-dolatshahi.webp (1200 × 1500 px, 4:5)"
+      monogram={initials(profile.name.display)}
+      widths={[240, 360, 480, 720]}
+      sizes="(min-width: 72rem) 14rem, (min-width: 48rem) 12rem, 8rem"
+      priority
+    />
+  </figure>
+
+  <div class="hero-bio">
+    {profile.intro.map((paragraph) => <p><Rich text={paragraph} /></p>)}
+    <ul class="intro-links">
+      <li><a href={withBase('/about/')}>About</a></li>
+      <li><a href={withBase('/research/')}>Research</a></li>
+      <li><a href={withBase('/publications/')}>Publications</a></li>
+    </ul>
+    <ProfileLinks />
+  </div>
+</section>

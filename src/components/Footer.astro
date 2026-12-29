@@ -1,0 +1,53 @@
+---
+import { profile, site } from '../lib/content';
+import { withBase } from '../lib/url';
+import Logo from './Logo.astro';
+import { resolveProfileLinks } from '../lib/icons';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="page">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">{profile.name.display}</p>
+        <p>{profile.department}</p>
+        <p>{profile.institution.name}</p>
+        <p style="margin-top:0.6rem"><a href={`mailto:${profile.contact.email}`}>{profile.contact.email}</a></p>
+      </div>
+
+      <nav aria-label="Site pages">
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-list">
+          {site.navigation.map((item) => <li><a href={withBase(item.href)}>{item.label}</a></li>)}
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Links</h2>
+        <ul class="footer-list">
+          {profile.institution.url && <li><a href={profile.institution.url}>{profile.institution.name}</a></li>}
+          {resolveProfileLinks(profile.profiles).map((l) => <li><a href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a></li>)}
+        </ul>
+        <div style="margin-top:1.25rem">
+          {
+            site.logo.url ? (
+              <a href={site.logo.url} class="quiet-link" aria-label={site.logo.alt}>
+                <Logo height={44} />
+              </a>
+            ) : (
+              <Logo height={44} />
+            )
+          }
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {year} {site.copyrightHolder}</span>
+      <span>{profile.location}</span>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,30 @@
+---
+import type { TimelineEntry } from '../lib/content';
+import Rich from './Rich.astro';
+
+interface Props {
+  entries: TimelineEntry[];
+}
+const { entries } = Astro.props;
+---
+
+<ol class="timeline">
+  {
+    entries.map((e) => (
+      <li class="timeline-item">
+        <span class="timeline-when">{e.period}</span>
+        <div>
+          <p class="timeline-title"><Rich text={e.title} /></p>
+          <p class="timeline-org">{e.url ? <a class="quiet-link" href={e.url}>{e.organization}</a> : e.organization}</p>
+          {e.thesisTitle && (
+            <p class="timeline-meta"><span class="meta-label">Thesis</span> <em><Rich text={e.thesisTitle} /></em></p>
+          )}
+          {e.advisor && (
+            <p class="timeline-meta"><span class="meta-label">Advisor</span> {e.advisor}</p>
+          )}
+          {e.details?.map((d) => <p class="timeline-meta"><Rich text={d} /></p>)}
+        </div>
+      </li>
+    ))
+  }
+</ol>

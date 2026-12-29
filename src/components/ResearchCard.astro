@@ -1,0 +1,91 @@
+---
+import type { ResearchProject } from '../types/content';
+import { findNews, findPublication, projectHref } from '../lib/content';
+import { findImage } from '../lib/images';
+import { formatDate } from '../lib/format';
+import { externalAttrs, resolveHref, withBase } from '../lib/url';
+import Photo from './Photo.astro';
+import Rich from './Rich.astro';
+
+interface Props {
+  project: ResearchProject;
+  /** Show only the summary parts (used on the project's own page). */
+  headingLevel?: 'h2' | 'h3';
+}
+const { project: p, headingLevel = 'h2' } = Astro.props;
+const Heading = headingLevel;
+
+const href = projectHref(p);
+const image = p.image && findImage(p.image.src) ? p.image : undefined;
+const news = p.relatedNews.map((id) => findNews(id)).filter((n) => !!n);
+const pubs = p.publications.map((id) => findPublication(id)).filter((x) => !!x);
+---
+
+<article class:list={['card', 'card-horizontal', { 'has-image': !!image }]} id={p.id}>
+  {image && <Photo image={image} widths={[480, 720, 1000]} sizes="(min-width: 56rem) 18rem, (min-width: 40rem) 14rem, 100vw" class="card-image" />}
+  <div class="card-body">
+    <p class="card-kind">{p.kind === 'project' ? 'Research project' : 'Research area'}</p>
+    <Heading class="card-title">
+      {href ? <a href={href.startsWith('/') ? withBase(href) : href} {...externalAttrs(href)}>{p.title}</a> : p.title}
+    </Heading>
+    <p class="card-summary"><Rich text={p.summary} /></p>
+
+    {
+      p.keywords.length > 0 && (
+        <ul class="keywords" aria-label="Topics">
+          {p.keywords.map((k) => <li>{k}</li>)}
+        </ul>
+      )
+    }
+
+    {
+      news.length > 0 && (
+        <div class="card-block">
+          <h4>Related announcements</h4>
+          <ul>
+            {news.map((n) => (
+              <li>
+                <a href={withBase(`/#news-${n!.id}`)}>{n!.title}</a>
+                <span class="card-date">{formatDate(n!.date, n!.displayDate)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
+
+    {
+      pubs.length > 0 && (
+        <div class="card-block">
+          <h4>Related publications</h4>
+          <ul>
+            {pubs.map((x) => (
+              <li>
+                <a href={withBase(`/publications/#pub-${x!.id}`)}>{x!.title}</a>
+                {x!.year && <span class="card-date">{x!.year}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
+
+    {
+      (href || p.links.length > 0) && (
+        <ul class="card-links">
+          {href && (
+            <li>
+              <a href={href.startsWith('/') ? withBase(href) : href} {...externalAttrs(href)}>
+                Project page
+                {href.startsWith('http') && <span class="sr-only"> (opens in a new tab)</span>}
+              </a>
+            </li>
+          )}
+          {p.links.map((l) => (
+            <li><a href={resolveHref(l.url)} {...externalAttrs(l.url)}>{l.label}</a></li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</article>

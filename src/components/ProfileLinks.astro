@@ -1,0 +1,41 @@
+---
+/**
+ * Academic profile links from profile.json. Renders nothing when none are listed.
+ *   variant "icons"   : compact row of brand icons (homepage)
+ *   variant "labeled" : icon + name + domain (About page)
+ */
+import { profile } from '../lib/content';
+import { resolveProfileLinks } from '../lib/icons';
+
+interface Props {
+  variant?: 'icons' | 'labeled';
+}
+const { variant = 'icons' } = Astro.props;
+const links = resolveProfileLinks(profile.profiles);
+---
+
+{
+  links.length > 0 && (
+    <ul class:list={['profile-links', `is-${variant}`]} aria-label="Academic and professional profiles">
+      {links.map((l) => (
+        <li>
+          <a
+            href={l.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            title={l.label}
+            aria-label={`${l.label} (opens in a new tab)`}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={l.path} fill="currentColor" /></svg>
+            {variant === 'labeled' && (
+              <span class="profile-link-text">
+                <span class="profile-link-name">{l.label}</span>
+                <span class="profile-link-host">{l.host}</span>
+              </span>
+            )}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}

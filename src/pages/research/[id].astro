@@ -1,0 +1,32 @@
+---
+/**
+ * Individual research-project pages. A page is generated for every project in
+ * src/content/research.json that has "detailPage": true. See README.
+ */
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ResearchCard from '../../components/ResearchCard.astro';
+import { research } from '../../lib/content';
+
+export const getStaticPaths = (() =>
+  research.projects.filter((p) => p.detailPage).map((project) => ({ params: { id: project.id }, props: { project } }))) satisfies GetStaticPaths;
+
+const { project } = Astro.props;
+---
+
+<BaseLayout title={project.title} description={project.summary} path={`/research/${project.id}/`}>
+  <div class="page">
+    <PageHeader title={project.title} lede={project.summary} crumbs={[{ label: 'Research', href: '/research/' }]} />
+    {
+      project.details.length > 0 && (
+        <div class="prose project-details">
+          {project.details.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+      )
+    }
+    <div class="project-card">
+      <ResearchCard project={{ ...project, detailPage: false }} headingLevel="h2" />
+    </div>
+  </div>
+</BaseLayout>

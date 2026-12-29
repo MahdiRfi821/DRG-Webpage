@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ResearchCard from '../../components/ResearchCard.astro';
+import FeaturedCarousel from '../../components/FeaturedCarousel.astro';
+import { research, site } from '../../lib/content';
+import { withBase } from '../../lib/url';
+
+const meta = site.pages.research;
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/research/">
+  <div class="page">
+    <PageHeader title={meta.title} lede={meta.lede} />
+
+    <FeaturedCarousel />
+
+    <div class="card-list">
+      {research.projects.map((project) => <ResearchCard project={project} />)}
+    </div>
+
+    <p class="section-footnote page-footnote">
+      <a href={withBase('/publications/')}>Publications</a> and <a href={withBase('/people/')}>research group members</a> are listed on their own pages.
+    </p>
+  </div>
+</BaseLayout>

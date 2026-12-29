@@ -1,0 +1,37 @@
+---
+/**
+ * Reusable breadcrumb trail for future inner pages, e.g.
+ *   <Breadcrumbs items={[{ label: 'Research', href: '/research/' }, { label: 'Earthquake Engineering' }]} />
+ * "Home" is added automatically. The last item is the current page.
+ */
+import { withBase } from '../lib/url';
+
+interface Crumb {
+  label: string;
+  href?: string;
+}
+interface Props {
+  items: Crumb[];
+}
+const { items } = Astro.props;
+const trail: Crumb[] = [{ label: 'Home', href: '/' }, ...items];
+---
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    {
+      trail.map((crumb, i) => {
+        const last = i === trail.length - 1;
+        return (
+          <li>
+            {last || !crumb.href ? (
+              <span aria-current={last ? 'page' : undefined}>{crumb.label}</span>
+            ) : (
+              <a href={withBase(crumb.href)}>{crumb.label}</a>
+            )}
+          </li>
+        );
+      })
+    }
+  </ol>
+</nav>

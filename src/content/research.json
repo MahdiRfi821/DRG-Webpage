@@ -1,0 +1,85 @@
+{
+  "interests": [
+    {
+      "id": "structural-health-monitoring-and-damage-assessment",
+      "title": "Structural Health Monitoring and Damage Assessment"
+    },
+    {
+      "id": "image-processing",
+      "title": "Image Processing"
+    },
+    {
+      "id": "ml",
+      "title": "Machine Learning"
+    },
+    {
+      "id": "earthquake-engineering",
+      "title": "Earthquake Engineering"
+    },
+    {
+      "id": "design-of-new-structural-systems",
+      "title": "Design of New Structural Systems"
+    },
+    {
+      "id": "computational-mechanics-and-numerical-methods-in-earthquake-engineering",
+      "title": "Computational Mechanics and Numerical Methods in Earthquake Engineering"
+    }
+  ],
+  "projects": [
+    {
+      "id": "csmsw",
+      "title": "Composite Steel-Masonry Shear Walls",
+      "kind": "project",
+      "summary": "Two or three sentences describing the project.",
+      "image": { "src": "research/diss_assemble_1_with_holes_seperete_nuts_3", "alt": "Describe the image" },
+      "keywords": ["Steel plate shear walls", "Coupling panels"],
+      "publications": ["cyclic-performance-of-composite-steel-masonry-shear-walls"],
+      "url": "https://example.org/project-page",
+      "links": [{ "label": "Dataset", "url": "https://example.org/data" }]
+    },
+    {
+      "id": "earthquake-engineering",
+      "title": "Earthquake Engineering",
+      "kind": "area",
+      "summary": "The study of how structures and structural systems respond to earthquake loading, and how they can be designed to perform safely.",
+      "keywords": [
+        "Steel plate shear walls",
+        "Bolted connections",
+        "Masonry structures"
+      ],
+      "relatedNews": [
+        "shear-slotted-bolted-connection-2016",
+        "coupling-panels-steel-plate-shear-walls-2016",
+        "masonry-structures-mceer-report-2016"
+      ]
+    },
+    {
+      "id": "computational-mechanics",
+      "title": "Computational Mechanics",
+      "kind": "area",
+      "summary": "The development and application of numerical methods to model the behavior of structures and materials.",
+      "keywords": [
+        "Computational modeling",
+        "Nonlinear analysis",
+        "Masonry structures"
+      ],
+      "relatedNews": [
+        "masonry-structures-mceer-report-2016"
+      ]
+    }
+  ],
+  "featured": {
+    "interval": 8,
+    "slides": [
+      {
+        "project": "csmsw"
+      },
+      {
+        "project": "csmsw"
+      },
+      {
+        "project": "computational-mechanics"
+      }
+    ]
+  }
+}

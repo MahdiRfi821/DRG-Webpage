@@ -1,0 +1,169 @@
+---
+/**
+ * Featured research slideshow. Slides come from "featured" in src/content/research.json.
+ * A slide without an image is shown as a text slide on the banner colour.
+ */
+import { featuredSlides, research } from '../lib/content';
+import { findImage } from '../lib/images';
+import { externalAttrs, resolveHref } from '../lib/url';
+import Photo from './Photo.astro';
+
+const slides = featuredSlides().map((s) => {
+  const image = s.image && findImage(s.image.src) ? s.image : undefined;
+  if (s.image && !image) {
+    console.warn(`[carousel] "${s.title}": image "${s.image.src}" not found; the slide is shown without it.`);
+  }
+  return { ...s, image, href: s.href ? resolveHref(s.href) : undefined };
+});
+const interval = research.featured.interval * 1000;
+---
+
+{
+  slides.length > 0 && (
+    <section class="carousel" aria-roledescription="carousel" aria-label="Featured research" data-carousel data-interval={interval}>
+      <div class="carousel-viewport" data-viewport>
+        {slides.map((s, i) => (
+          <div
+            class:list={['slide', { 'is-active': i === 0, 'has-image': !!s.image }]}
+            role="group"
+            aria-roledescription="slide"
+            aria-label={`${i + 1} of ${slides.length}`}
+            aria-hidden={i === 0 ? undefined : 'true'}
+            data-slide
+          >
+            {s.image && (
+              <Photo
+                image={s.image}
+                widths={[768, 1200, 1600]}
+                sizes="(min-width: 76rem) 72rem, 100vw"
+                class="slide-image"
+                priority={i === 0}
+              />
+            )}
+            <div class="slide-text">
+              <h2 class="slide-title">
+                {s.href ? <a href={s.href} {...externalAttrs(s.href)}>{s.title}</a> : s.title}
+              </h2>
+              {s.description && <p class="slide-description">{s.description}</p>}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {
+        slides.length > 1 && (
+          <div class="carousel-controls" data-controls>
+            <button type="button" class="carousel-button" data-prev aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" /></svg>
+            </button>
+            <ul class="carousel-dots">
+              {slides.map((s, i) => (
+                <li>
+                  <button type="button" data-dot={i} aria-label={`Go to slide ${i + 1}: ${s.title}`} aria-current={i === 0 ? 'true' : undefined}></button>
+                </li>
+              ))}
+            </ul>
+            <button type="button" class="carousel-button" data-next aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5" /></svg>
+            </button>
+            <button type="button" class="carousel-button carousel-toggle" data-toggle aria-label="Pause automatic slide changes">
+              <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="7" y="5.5" width="3.2" height="13" rx="0.6" /><rect x="13.8" y="5.5" width="3.2" height="13" rx="0.6" /></svg>
+              <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8v12.4a.6.6 0 0 0 .9.5l10-6.2a.6.6 0 0 0 0-1L8.9 5.3a.6.6 0 0 0-.9.5Z" /></svg>
+            </button>
+          </div>
+        )
+      }
+    </section>
+  )
+}
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-carousel]');
+  const slides = root ? Array.from(root.querySelectorAll<HTMLElement>('[data-slide]')) : [];
+
+  if (root && slides.length > 1) {
+    const dots = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-dot]'));
+    const toggle = root.querySelector<HTMLButtonElement>('[data-toggle]')!;
+    const interval = Number(root.dataset.interval) || 8000;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    let index = 0;
+    let timer: number | undefined;
+    // Visitors who prefer reduced motion get no automatic changes unless they press play.
+    let playing = !reduced.matches;
+    let hovering = false;
+    let focusing = false;
+
+    const show = (next: number) => {
+      index = (next + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        const active = i === index;
+        s.classList.toggle('is-active', active);
+        if (active) s.removeAttribute('aria-hidden');
+        else s.setAttribute('aria-hidden', 'true');
+        s.toggleAttribute('inert', !active);
+      });
+      dots.forEach((d, i) => (i === index ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+    };
+
+    const stop = () => {
+      window.clearTimeout(timer);
+      timer = undefined;
+    };
+    const schedule = () => {
+      stop();
+      if (playing && !hovering && !focusing && !document.hidden) {
+        timer = window.setTimeout(() => {
+          show(index + 1);
+          schedule();
+        }, interval);
+      }
+    };
+    const syncToggle = () => {
+      toggle.setAttribute('aria-label', playing ? 'Pause automatic slide changes' : 'Start automatic slide changes');
+      toggle.classList.toggle('is-paused', !playing);
+      // Announce slide changes only when they are not automatic
+      root.querySelector('[data-viewport]')!.setAttribute('aria-live', playing ? 'off' : 'polite');
+    };
+
+    const go = (n: number) => {
+      show(n);
+      schedule();
+    };
+
+    root.querySelector('[data-prev]')!.addEventListener('click', () => go(index - 1));
+    root.querySelector('[data-next]')!.addEventListener('click', () => go(index + 1));
+    dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+    toggle.addEventListener('click', () => {
+      playing = !playing;
+      syncToggle();
+      schedule();
+    });
+
+    // Never advance while someone is reading or interacting
+    root.addEventListener('mouseenter', () => { hovering = true; stop(); });
+    root.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+    root.addEventListener('focusin', () => { focusing = true; stop(); });
+    root.addEventListener('focusout', (e) => {
+      if (!root.contains(e.relatedTarget as Node)) {
+        focusing = false;
+        schedule();
+      }
+    });
+    document.addEventListener('visibilitychange', schedule);
+    reduced.addEventListener('change', (e) => {
+      playing = !e.matches;
+      syncToggle();
+      schedule();
+    });
+
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+    });
+
+    slides.forEach((s, i) => s.toggleAttribute('inert', i !== 0));
+    syncToggle();
+    schedule();
+  }
+</script>

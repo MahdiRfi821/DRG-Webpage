@@ -1,0 +1,11 @@
+---
+import { latestNews } from '../lib/content';
+import Section from './Section.astro';
+import NewsItem from './NewsItem.astro';
+
+const items = latestNews();
+---
+
+<Section id="news" title="News and announcements">
+  {items.map((item) => <NewsItem item={item} />)}
+</Section>

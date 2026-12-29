@@ -1,0 +1,49 @@
+{
+  "assistants": [
+    {
+      "id": "mohammad-danesh",
+      "name": "Mohammad Danesh",
+      "photo": "teaching/photo_2024-02-04_02-05-13",
+      "assignments": [
+        { "courseId": "design-of-reinforced-concrete-structures-1", "semesters": ["Fall 2025", "Fall 2026"] },
+        { "courseId": "design-of-reinforced-concrete-structures-2", "semesters": ["Spring 2025"] }
+      ]
+    },
+    {
+      "id": "kiyana-kari",
+      "name": "Kiyana Kari",
+      "photo": "teaching/Kiana_Kari",
+      "assignments": [
+        { "courseId": "design-of-reinforced-concrete-structures-1", "semesters": ["Fall 2024", "Fall 2025"] },
+        { "courseId": "design-of-reinforced-concrete-structures-2", "semesters": ["Spring 2025"] }
+      ]
+    },
+    {
+      "id": "hossein-ghorbani",
+      "name": "Hossein Ghorbani",
+      "photo": "teaching/photo_2025-09-26_02-40-15",
+      "assignments": [
+        { "courseId": "design-of-reinforced-concrete-structures-1", "semesters": ["Fall 2024","Fall 2025", "Fall 2026"] },
+        { "courseId": "design-of-reinforced-concrete-structures-2", "semesters": ["Spring 2025"] }
+      ]
+    },
+    {
+      "id": "arman-hajmohammadi",
+      "name": "Arman Hajmohammadi",
+      "photo": "teaching/images",
+      "assignments": [
+        { "courseId": "design-of-reinforced-concrete-structures-1", "semesters": ["Fall 2025", "Fall 2026"] },
+        { "courseId": "design-of-reinforced-concrete-structures-2", "semesters": ["Spring 2025"] }
+      ]
+    },
+    {
+      "id": "mahdi-rafiee",
+      "name": "Mahdi Rafiee",
+      "photo": "teaching/Photo_IMG_5541_m",
+      "assignments": [
+        { "courseId": "design-of-reinforced-concrete-structures-1", "semesters": ["Fall 2025", "Fall 2026"] },
+        { "courseId": "design-of-reinforced-concrete-structures-2", "semesters": ["Spring 2025"] }
+      ]
+    }
+  ]
+}
